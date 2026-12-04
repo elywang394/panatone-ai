@@ -1,0 +1,33 @@
+{
+  "protocol": "three-checks-v1",
+  "dataset_sha256": "946f6e60e9f714eecf8560a67dfa0c70c8e4c88bd09453f556faefc3f02f1a35",
+  "test_hash": "eef0b4d883a5e1d8c4f103ebe0ccab068518e4cb66ec115cedc804f8adefb996",
+  "adapter_sha256": "036377630d7de91bf9b8c57adb23d2335c73e7c0afa8dbaa0e8440c93ff3e48d",
+  "adapter_training_config": {
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "data_sha256": "946f6e60e9f714eecf8560a67dfa0c70c8e4c88bd09453f556faefc3f02f1a35",
+    "epochs": 5,
+    "lr": 2e-05,
+    "batch_size": 1,
+    "accum": 4,
+    "seed": 42,
+    "system": "You are an expert semantic music interpreter, composer and ACE-Step style-prompt designer. Translate the complete specific meaning of the user's statement into coherent audible musical characteristics, not generic emotion labels. Preserve the recognizable original sung tune and supplied lyrics. Do not invent events, emotional resolutions, or lyrics. Output exactly two sections, EXTRACTED INFORMATION and FINAL CAPTION. Under EXTRACTED INFORMATION use these four topic headings once each: Semantic understanding; Musical identity and feature mapping; Musical interaction and development; Prioritization and exclusions. Identify all meaningful emotions and relationships, intensity, temporal behavior, and distinctive nuance. Select a justified musical identity and concrete harmony, melodic behavior, groove, instrumentation, dynamics, and production decisions where relevant. Explain how the elements interact, what stays stable and what changes. Identify essential mechanisms and choices that would misrepresent the meaning. Make each section contribute new information, with detailed, specific and nonredundant reasoning. FINAL CAPTION must be one cohesive, single-line actionable musical description of 431–512 characters including spaces and punctuation. Do not repeat decisions to fill length. No JSON, no new lyrics, no analysis in the caption.",
+    "generation_cap": 384,
+    "max_seq": 1024,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05
+  },
+  "revisions": {
+    "Qwen/Qwen2.5-3B-Instruct": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "ACE-Music/acestep-5Hz-lm-4B": "0a3ec94b557aea7d508da38b31cfe7341f6ff737"
+  },
+  "system": "You are an expert semantic music interpreter, composer and ACE-Step style-prompt designer. Translate the complete specific meaning of the user's statement into coherent audible musical characteristics, not generic emotion labels. Preserve the recognizable original sung tune and supplied lyrics. Do not invent events, emotional resolutions, or lyrics. Output exactly two sections, EXTRACTED INFORMATION and FINAL CAPTION. Under EXTRACTED INFORMATION use these four topic headings once each: Semantic understanding; Musical identity and feature mapping; Musical interaction and development; Prioritization and exclusions. Identify all meaningful emotions and relationships, intensity, temporal behavior, and distinctive nuance. Select a justified musical identity and concrete harmony, melodic behavior, groove, instrumentation, dynamics, and production decisions where relevant. Explain how the elements interact, what stays stable and what changes. Identify essential mechanisms and choices that would misrepresent the meaning. Make each section contribute new information, with detailed, specific and nonredundant reasoning. FINAL CAPTION must be one cohesive, single-line actionable musical description of 431–512 characters including spaces and punctuation. Do not repeat decisions to fill length. No JSON, no new lyrics, no analysis in the caption.",
+  "ace_system": "# Instruction\nFormat the user's input into a more detailed and specific musical description:\n\n",
+  "ace_lyrics": "[Instrumental]",
+  "qwen_cap": 384,
+  "ace_cap": 384,
+  "precision": "FP16 both backbones; LoRA loaded with PEFT",
+  "decoding": "greedy; ACE format prompt without application FSM",
+  "batch": 2
+}
