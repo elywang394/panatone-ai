@@ -17,11 +17,26 @@
 (function () {
   "use strict";
 
-  var SETTINGS = window.PANATONE_SETTINGS || {};
+  // A typo in assets/settings.js (missing quote or comma, curly quotes pasted from
+  // Docs/Word, ...) stops that file from running, so window.PANATONE_SETTINGS is
+  // never defined. Detect that so the banner can say so instead of silently
+  // behaving like an empty ENDPOINT.
+  var SETTINGS_LOADED = !!window.PANATONE_SETTINGS && typeof window.PANATONE_SETTINGS === "object";
+  var SETTINGS = SETTINGS_LOADED ? window.PANATONE_SETTINGS : {};
   var SETS = window.PANATONE_SETS || [];
   var CONTENT = window.PANATONE_CONTENT || "audio/content.mp3";
-  var ENDPOINT = String(SETTINGS.ENDPOINT || "").trim();
+  var RAW_ENDPOINT = String(SETTINGS.ENDPOINT || "").trim();
+  var ENDPOINT_VALID = /^https:\/\//i.test(RAW_ENDPOINT);
+  var ENDPOINT = ENDPOINT_VALID ? RAW_ENDPOINT : "";
   var BLIND = SETTINGS.BLIND !== false;
+  // "" (all good), "nosettings", "emptyendpoint" or "badendpoint"
+  var SETUP_PROBLEM = !SETTINGS_LOADED ? "nosettings"
+    : !RAW_ENDPOINT ? "emptyendpoint"
+    : !ENDPOINT_VALID ? "badendpoint" : "";
+  if (SETUP_PROBLEM && window.console && console.warn) {
+    console.warn("[PanATone] listening test is in demo mode: " + SETUP_PROBLEM +
+      " (see assets/settings.js). Run PanATone.setup in the console for details.");
+  }
   var SCHEMA = 1;
 
   var KEYS = {
@@ -326,7 +341,13 @@
     if (!bannerBox) return;
     var text = "";
     if (mode === "local") {
-      text = "Demo mode: no shared backend is configured, so votes are saved only in this browser and the bars show only your own votes.";
+      if (SETUP_PROBLEM === "nosettings") {
+        text = "Demo mode: the settings file (assets/settings.js) didn't load or has a typo, so no shared backend is connected. Votes are saved only in this browser.";
+      } else if (SETUP_PROBLEM === "badendpoint") {
+        text = "Demo mode: ENDPOINT in assets/settings.js doesn't look like a web address (it should start with https://), so no shared backend is connected. Votes are saved only in this browser.";
+      } else {
+        text = "Demo mode: ENDPOINT in assets/settings.js is empty, so no shared backend is connected. Votes are saved only in this browser and the bars show only your own votes.";
+      }
     } else if (mode === "offline") {
       text = "Couldn't reach the shared vote counter. Your votes are saved in this browser and will be sent when it's reachable.";
     } else if (mode === "connecting") {
@@ -453,6 +474,7 @@
   window.PanATone = {
     sessionId: sessionId,
     blind: BLIND,
+    setup: { settingsLoaded: SETTINGS_LOADED, endpoint: RAW_ENDPOINT, endpointValid: ENDPOINT_VALID, problem: SETUP_PROBLEM || "none" },
     get mode() { return mode; },
     get aggregate() { return aggregate; },
     votes: votes,
