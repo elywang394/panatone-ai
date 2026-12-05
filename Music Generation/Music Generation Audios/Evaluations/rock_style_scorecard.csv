@@ -1,0 +1,5 @@
+Recording,CLAP sound sim,CLAP 95% CI,Harmony (any key),Harmony (same key),BPM (beat_track),BPM (autocorr),Tempo ratio (autocorr),Ratio after x2 or /2 (autocorr),Key guess,Key margin,Minor 3rd share
+Ours,0.419,0.394 to 0.441,0.468,-0.024,99.384,99.384,0.519,1.038,F major,0.096,0.248
+ACE,0.886,0.882 to 0.890,0.406,-0.12,129.199,126.048,0.659,1.317,F major,0.054,0.433
+(control) style half vs half,0.938,,0.84,0.84,,,,,,,
+(reference) Reference,,,,,95.703,191.406,,,E minor,0.221,0.56

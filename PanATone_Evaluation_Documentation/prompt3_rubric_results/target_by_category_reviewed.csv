@@ -1,0 +1,57 @@
+category,part,method,mean,count
+Abstract and conceptual experience,caption,base_qwen,2.933333333333333,12
+Abstract and conceptual experience,caption,panatone,4.183333333333334,12
+Abstract and conceptual experience,extraction,base_qwen,3.1666666666666665,12
+Abstract and conceptual experience,extraction,panatone,4.183333333333334,12
+Ambiguous and unconventional experiences,caption,base_qwen,3.025,8
+Ambiguous and unconventional experiences,caption,panatone,3.8,8
+Ambiguous and unconventional experiences,extraction,base_qwen,3.05,8
+Ambiguous and unconventional experiences,extraction,panatone,3.8,8
+Anticipation and uncertainty,caption,base_qwen,3.05,8
+Anticipation and uncertainty,caption,panatone,4.0,8
+Anticipation and uncertainty,extraction,base_qwen,3.05,8
+Anticipation and uncertainty,extraction,panatone,4.0,8
+Cause and consequence,caption,base_qwen,3.075,8
+Cause and consequence,caption,panatone,3.7,8
+Cause and consequence,extraction,base_qwen,3.15,8
+Cause and consequence,extraction,panatone,3.775,8
+Connection distance and independence,caption,base_qwen,3.125,8
+Connection distance and independence,caption,panatone,3.825,8
+Connection distance and independence,extraction,base_qwen,3.025,8
+Connection distance and independence,extraction,panatone,3.7,8
+Emotional coexistence,caption,base_qwen,2.7,8
+Emotional coexistence,caption,panatone,3.95,8
+Emotional coexistence,extraction,base_qwen,3.025,8
+Emotional coexistence,extraction,panatone,4.05,8
+Gradual development and change,caption,base_qwen,3.175,8
+Gradual development and change,caption,panatone,4.35,8
+Gradual development and change,extraction,base_qwen,3.125,8
+Gradual development and change,extraction,panatone,4.35,8
+High-intensity experiences,caption,base_qwen,3.45,8
+High-intensity experiences,caption,panatone,3.575,8
+High-intensity experiences,extraction,base_qwen,3.325,8
+High-intensity experiences,extraction,panatone,3.575,8
+Intensity energy and activation,caption,base_qwen,2.65,4
+Intensity energy and activation,caption,panatone,4.5,4
+Intensity energy and activation,extraction,base_qwen,2.7,4
+Intensity energy and activation,extraction,panatone,4.5,4
+Internal versus external expression,caption,base_qwen,3.15,4
+Internal versus external expression,caption,panatone,4.25,4
+Internal versus external expression,extraction,base_qwen,3.15,4
+Internal versus external expression,extraction,panatone,4.25,4
+Restraint and suppressed expression,caption,base_qwen,2.9,4
+Restraint and suppressed expression,caption,panatone,4.0,4
+Restraint and suppressed expression,extraction,base_qwen,3.0,4
+Restraint and suppressed expression,extraction,panatone,4.0,4
+Simple everyday experiences,caption,base_qwen,3.175,8
+Simple everyday experiences,caption,panatone,3.925,8
+Simple everyday experiences,extraction,base_qwen,3.125,8
+Simple everyday experiences,extraction,panatone,3.925,8
+Stability and instability,caption,base_qwen,2.825,8
+Stability and instability,caption,panatone,4.2,8
+Stability and instability,extraction,base_qwen,3.25,8
+Stability and instability,extraction,panatone,4.2,8
+Temporal progression,caption,base_qwen,2.7,4
+Temporal progression,caption,panatone,3.7,4
+Temporal progression,extraction,base_qwen,2.8499999999999996,4
+Temporal progression,extraction,panatone,3.75,4

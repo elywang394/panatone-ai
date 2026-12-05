@@ -1,0 +1,30 @@
+{
+  "strategy": "Metaphor \u2192 Audible Sensation",
+  "heldout_statements": 100,
+  "families": 25,
+  "generations": 300,
+  "nonempty_captions": 297,
+  "reference_metric_records": 400,
+  "target_ratings": 400,
+  "alignment_ratings": 300,
+  "new_alignment_ratings": 200,
+  "reused_ace_alignment_ratings": 100,
+  "all_three_checks_complete": true,
+  "judge": "GPT-6.2 chat-based direct text assessment",
+  "human_validation_performed": false,
+  "audio_validation_performed": false,
+  "judge_calibration_on_independent_human_ratings_performed": false,
+  "identity_handling": "Anonymized candidates scored without model labels in scoring view; prior project identities known and writing style may disclose identities. Not independently blinded.",
+  "missing_caption_score": 0,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261202,
+  "bootstrap_unit": "heldout family",
+  "ace_reuse": "Exact statement and caption matches to Prompt 1; previous ratings reused rather than creating a second independent observation.",
+  "limitations": [
+    "Synthetic references; a plausible alternative may differ from target.",
+    "Single chat judge; scores and bootstrap intervals do not measure judge reliability.",
+    "High musical actionability scores require independent validation.",
+    "No generated audio assessed.",
+    "Prompt 3 results pending."
+  ]
+}

@@ -1,0 +1,59 @@
+,,,target_score,target_score,target_score
+,,,mean,std,count
+category,method,part,,,
+Abstract and conceptual experience,base_qwen,caption,3.1833333333333336,0.6293334617359909,12
+Abstract and conceptual experience,base_qwen,extraction,3.233333333333333,0.5773502691896258,12
+Abstract and conceptual experience,panatone,caption,4.55,0.3529099807960305,12
+Abstract and conceptual experience,panatone,extraction,4.55,0.3529099807960305,12
+Ambiguous and unconventional experiences,base_qwen,caption,3.35,0.41057451037714043,8
+Ambiguous and unconventional experiences,base_qwen,extraction,3.225,0.6273527146441853,8
+Ambiguous and unconventional experiences,panatone,caption,4.175,0.5284748946598261,8
+Ambiguous and unconventional experiences,panatone,extraction,4.175,0.4832922806867791,8
+Anticipation and uncertainty,base_qwen,caption,2.725,1.1756457192295888,8
+Anticipation and uncertainty,base_qwen,extraction,3.25,0.4105745103771404,8
+Anticipation and uncertainty,panatone,caption,4.375,0.7126409634992524,8
+Anticipation and uncertainty,panatone,extraction,4.3,0.6928203230275508,8
+Cause and consequence,base_qwen,caption,2.925,0.5230405611149376,8
+Cause and consequence,base_qwen,extraction,2.975,0.5391792704790178,8
+Cause and consequence,panatone,caption,3.85,0.5318431562567509,8
+Cause and consequence,panatone,extraction,4.0,0.3207134902949091,8
+Connection distance and independence,base_qwen,caption,3.0250000000000004,0.3284161123592186,8
+Connection distance and independence,base_qwen,extraction,3.0250000000000004,0.2712405363721076,8
+Connection distance and independence,panatone,caption,3.95,0.8928285709714137,8
+Connection distance and independence,panatone,extraction,4.05,0.8992059989632118,8
+Emotional coexistence,base_qwen,caption,3.325,0.319597961731387,8
+Emotional coexistence,base_qwen,extraction,3.175,0.3105295017040594,8
+Emotional coexistence,panatone,caption,4.175,0.47132033389496053,8
+Emotional coexistence,panatone,extraction,4.125,0.5444525428617002,8
+Gradual development and change,base_qwen,caption,2.825,1.1877349391654208,8
+Gradual development and change,base_qwen,extraction,3.4250000000000003,0.3770183777256184,8
+Gradual development and change,panatone,caption,4.4,0.6324555320336757,8
+Gradual development and change,panatone,extraction,4.4,0.6324555320336757,8
+High-intensity experiences,base_qwen,caption,3.1,0.931971796017148,8
+High-intensity experiences,base_qwen,extraction,3.575,0.36154430670982185,8
+High-intensity experiences,panatone,caption,4.0,0.7010196655077313,8
+High-intensity experiences,panatone,extraction,4.25,0.4750939756661683,8
+Intensity energy and activation,base_qwen,caption,3.1999999999999997,0.4898979485566356,4
+Intensity energy and activation,base_qwen,extraction,3.0,0.5416025603090638,4
+Intensity energy and activation,panatone,caption,4.0,0.8485281374238568,4
+Intensity energy and activation,panatone,extraction,4.0,0.8485281374238568,4
+Internal versus external expression,base_qwen,caption,3.35,0.5,4
+Internal versus external expression,base_qwen,extraction,3.45,0.5507570547286101,4
+Internal versus external expression,panatone,caption,4.25,0.378593889720018,4
+Internal versus external expression,panatone,extraction,4.25,0.378593889720018,4
+Restraint and suppressed expression,base_qwen,caption,3.2,0.3265986323710905,4
+Restraint and suppressed expression,base_qwen,extraction,3.2,0.32659863237109055,4
+Restraint and suppressed expression,panatone,caption,4.0,0.23094010767585038,4
+Restraint and suppressed expression,panatone,extraction,4.05,0.1914854215512677,4
+Simple everyday experiences,base_qwen,caption,2.9250000000000003,0.477343841331532,8
+Simple everyday experiences,base_qwen,extraction,2.775,0.5599744892148468,8
+Simple everyday experiences,panatone,caption,4.5,0.40000000000000013,8
+Simple everyday experiences,panatone,extraction,4.5249999999999995,0.39910614413425716,8
+Stability and instability,base_qwen,caption,3.25,0.9118270512704543,8
+Stability and instability,base_qwen,extraction,3.275,0.9558093055476224,8
+Stability and instability,panatone,caption,4.3,0.5451081150953978,8
+Stability and instability,panatone,extraction,4.35,0.46291004988627554,8
+Temporal progression,base_qwen,caption,2.1,1.465150731722394,4
+Temporal progression,base_qwen,extraction,2.9000000000000004,0.47609522856952335,4
+Temporal progression,panatone,caption,4.5,0.47609522856952347,4
+Temporal progression,panatone,extraction,4.5,0.47609522856952347,4

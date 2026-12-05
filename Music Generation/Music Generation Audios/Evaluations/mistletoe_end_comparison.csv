@@ -1,0 +1,6 @@
+Metric,Ours,ACE,Control (style half vs half),Closer to Reference
+CLAP sound similarity (higher = closer),0.627,0.489,0.97,Ours
+"Harmony, any key (higher = closer)",0.82,0.785,0.864,Ours
+Mode lean (Reference = unclear),unclear,unclear,,inconclusive
+Minorness gap to Reference (lower = closer),0.052999999999999964,0.175,,Ours
+"CLAP bootstrap P(Ours closer than ACE), optimistic",1.0,,,

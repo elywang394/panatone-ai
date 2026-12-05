@@ -1,0 +1,4 @@
+Recording,Minorness (full chroma),% windows leaning minor,Bass share on minor tonic (vs relative major),Overall lean
+Reference,0.111,97.674,0.803,minor
+Ours,0.037,77.778,0.836,minor
+ACE,-0.001,44.444,0.66,unclear

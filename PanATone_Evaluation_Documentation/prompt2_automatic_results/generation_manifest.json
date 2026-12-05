@@ -1,0 +1,56 @@
+{
+  "protocol": "prompt2-three-checks-v1",
+  "dataset_sha256": "ef89be2426cb3d159aa93dc997ec3f061aef14a174b18036a44795c63d031b54",
+  "test_hash": "2cf0e5b9f0d7b0feb07530c7ae96c01d8039d803fefab1e78fd0268d87846796",
+  "adapter_sha256": "39b4e97e6c1f2636f17998b19f26bfdd17c3c33d9d3ad177c47e91ab426d8ad9",
+  "adapter_training_config": {},
+  "expected_weights_sha256": "9067ce20a13a2defa358aff92c5798e51eae9be5fa401d4d53c29cb03ff8a56b",
+  "selection": {
+    "epoch": 4,
+    "rule": "max validation raw compatibility, then min validation loss",
+    "adapter_path": "/content/drive/MyDrive/PanATone/audible_sensation_600/best_adapter",
+    "metrics": {
+      "n": 60,
+      "finished": 1,
+      "structure_ok": 1,
+      "length_ok": 0.85,
+      "raw_compatible": 0.85,
+      "mean_chars": 472.5833333333333,
+      "mean_repetition": 0.002764280443591512,
+      "mean_extraction_repetition": 0.0023534771568301436,
+      "nonempty_rate": 1,
+      "too_long_rate": 0.1,
+      "too_short_nonempty_rate": 0.05,
+      "mean_generated_tokens": 255.96666666666667,
+      "epoch": 4,
+      "step": 600,
+      "learning_rate": 4.20757363253857e-06,
+      "train_loss": 0.6416529372347669,
+      "validation_loss": 0.6330616592424245,
+      "skipped_updates": 0
+    }
+  },
+  "revisions": {
+    "Qwen/Qwen2.5-3B-Instruct": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "ACE-Music/acestep-5Hz-lm-4B": "0a3ec94b557aea7d508da38b31cfe7341f6ff737"
+  },
+  "system": "You are an expert musical sound designer, producer, sensory music interpreter and ACE-Step style-prompt designer. Translate the user's complete statement into a distinctive audible musical experience, not generic emotion or genre labels. Output exactly two sections, EXTRACTED INFORMATION and FINAL CAPTION. Under EXTRACTED INFORMATION use these four topic headings once each: Perceptual qualities; Sonic identity and feature mapping; Sensory interaction and development; Prioritization and exclusions. Identify essential implied weight, space, movement, texture, temperature/color, energy, continuity and contrasts; select only relevant qualities and distinguish dominant from background sensations. Choose coherent sonic identity, instrumental timbres, frequency balance and register, rhythmic sensation, bass, melodic and harmonic texture, spatial production, density, attack and decay where relevant. Explain how independent layers interact and how sensation changes or remains stable; preserve the relationships and timing in the statement. Prioritize audible mechanisms, not a checklist. Avoid literal environmental sound effects, unsupported events and forced emotional resolutions. Preserve the recognizable original sung tune and supplied lyrics. Make each heading contribute specific nonredundant information. FINAL CAPTION is one cohesive single-line actionable musical description of 431–512 characters including spaces and punctuation. Carry the central audible mechanism from the extraction into the caption. No metaphor restatement, analysis, section headings within the caption, new lyrics or JSON.",
+  "qwen_cap": 384,
+  "precision": "Qwen FP16; LoRA via PEFT; reused ACE precision recorded separately",
+  "decoding": "Qwen greedy, ACE reused from verified native Format run",
+  "batch": 2,
+  "ace_source_archive_sha256": "65e88f96d82ffdbe6eea02dc450346e8550c540878e9697246adb95c22a47ecb",
+  "ace_manifest": {
+    "model": "ACE-Music/acestep-5Hz-lm-4B",
+    "revision": "0a3ec94b557aea7d508da38b31cfe7341f6ff737",
+    "native_commit": "ca1e85fe9430179831e6bc6be790c332190a3866",
+    "dtype": "torch.float32",
+    "device_count": 2,
+    "decoding": "official Format FSM, greedy (temperature=0), metadata+lyrics",
+    "max_new_tokens": 768,
+    "lyrics": "[Instrumental]",
+    "qwen_hash": "1cd741f02eefcba8cae61915b7eee735bfeb2d2d262cb2e9d57d073d1b8475cc",
+    "original_test_hash": "eef0b4d883a5e1d8c4f103ebe0ccab068518e4cb66ec115cedc804f8adefb996"
+  },
+  "ace_reuse_hash": "84bae871c1a115b18f85e06e2967a133421dbb78fb2309a245e8a60245f0f51d"
+}

@@ -1,0 +1,400 @@
+1ca|33334|Distortion and tune remain, production omitted;clear source becoming distorted;static/hum broadly comparable;clear-to-distorted but no dry trace details;no clear contradiction
+1cb|44444|Clear phrase and diffusion, exact pitch/timing absent;source versus medium broadly preserved;delay/feedback comparable to fluttering delay;dry vocal and diffuse layer preserved;organ added rather than source directly processed
+1ea|44444|Source and progression covered, exact pitch/timing absent;medium/source distinction broadly retained;echo and defined transients serve similar purpose;dry trace and longer decay;new organ instead of transformed source
+1eb|33334|Core meaning covered, genre and mix absent;explicit medium distortion;crisp versus fuzzy sound but limited implementation;secondary distortion over clear source;no reversal
+2ca|22233|Physical description only, arrangement missing;surface instability recognized but subtle;no comparable bass/chord mechanism;weight-dependent shift stated;does not contradict but weakens failure
+2cb|33434|Stable kick and conditional high harmonic, buckle absent;firm surface tested but no actual failure;contrast of bass and high tone partially comparable;weight-triggered event but no chord buckling;does not reproduce collapse
+2ea|22232|Surface and weight recognized, sonic plan absent;subtle instability rather than failure;sensory labels not usable chord mechanism;weight relation stated;excludes original tune emphasis
+2eb|44434|Most conceptual and arrangement sections present;fragile surface explicitly identified;defined grid/conditional harmonic comparable but weaker;conditional change not actual buckle;source retained, collapse omitted
+3ca|22324|Pulse and group movement only;leader dependence missing;percussion partially comparable;no conditional sequence;no explicit contradiction
+3cb|44444|Chain trigger and stable pulse, missing quiet cycles;one cue initiates followers;sequencer trigger equivalent to bass cue;ordered response but no silent no-cue cycles;source retained
+3ea|22323|Rhythm covered but dependence and detail absent;collective progression not trigger;steady pulse only;no leader-follower condition;no emphasis melody weakens preservation
+3eb|44444|Trigger and independent response covered;one movement initiates chain;grid and sequencer functionally similar;ordered notes but silent cycles missing;retains source
+4ca|44445|Snap-back and stable bass, stretching weak;sudden elastic return;pitch and crisp attack comparable;decay then return rather than explicit extension;faithful overall
+4cb|33334|Peak and release, bass and return missing;sharp snap without exact elastic return;metallic transient equivalent only partly;build and dissipate not restore pitch;no direct reversal
+4ea|44445|Elastic rebound and arrangement covered;explicit elastic return;pitch and decay mechanisms comparable;initial stretch weak;source preserved
+4eb|33334|Detailed impact/release but no restored note;elastic return becomes explosion;high metallic attack partially comparable;build and dissipation not return;no overt contradiction except reduced low end
+5ca|33323|Energy to calm covered, rapid pulse lost;meditation through slowing not familiarity;strings/pads contrast rather than repeated motor pulse;slows explicitly against reference;meaningful change to pace
+5cb|45545|Repeated fast pattern, exact dynamic smoothing absent;familiar fast movement becomes calm;grid and fixed bass comparable to motor pulse;fast subdivisions retained;no contradiction
+5ea|33323|Familiarity named, rhythm and tempo differ;high to low energy via slowing;soft acoustic arrangement only partly equivalent;slows in opposition to reference;excludes complex rhythm not critical
+5eb|45545|Core movement and arrangement retained;recognition rather than slowing;fixed fast grid and bass equivalent;familiar repetition retained, dynamic smoothing implicit;source preserved
+6ca|33444|Repeated motif and stable melody, mix absent;checks do not change underlying state;repetition and unchanged melody comparable;restlessness rises over unchanged basis;no contradiction
+6cb|44444|Fixed beat and pressure, unchanged harmony implicit;repeated effort cannot change state;grid and filtering comparable;fixed pattern while upper detail changes;source intact
+6ea|44444|Repeated futile effort and arrangement mostly present;unchanged underlying state explicit;electronic accents/filter functionally close;fixed beat versus pressure, harmonic stasis implicit;no contradiction
+6eb|33444|Repetition and stable melody covered, production absent;internal restlessness and futile repetition;steady rhythm/melody comparable;tension grows without melody change;no harmful addition
+7ca|44445|Bright unwavering groove and drifting layer;confident direction despite mismatch;drifting harmony equivalent to bass-root deviation;unchanged phrase versus drift;source maintained
+7cb|22221|Steady pulse only;indecision reverses confidence;no harmonic misdirection;no contrast or direction;explicitly replaces confidence with indecision
+7ea|44445|Direction and mismatch, arrangement detailed;clear direction incorrect;modulated harmony substitutes for root;unwavering phrase plus drift;source preserved
+7eb|22222|Steady pulse and cool sound only;confidence and wrong direction absent;no contrasting harmonic mechanism;explicit minimal contrast;misses central contradiction
+8ca|33334|Unequal memory stated, exact contour and response absent;memory importance recognized;slow piano/depth only partially comparable;no later stronger voice;no contradiction
+8cb|44444|Unequal salience and distinct roles, exact contour absent;two different perceptual weights;warm/distant placement comparable to duration;different voices but later response weak;source preserved
+8ea|44444|Unequal importance and roles, exact contour absent;shared memory differs in significance;stereo and amplitude comparable to decay;separate voices but temporal order weak;source intact
+8eb|33333|Shared memory, distance and repetition covered;unequal importance only weak;single foreground piano lacks contrasting response;personal feeling secondary rather than two recollections;no explicit reversal but changes emphasis
+9ca|44445|Failed phrase and retained foundation;failure does not invalidate attempt;acoustic chamber roles comparable;shortfall and continued resonance;no contradiction
+9cb|33334|Failure/correctness stated, stable foundation missing;melancholy dominates;staccato acoustics partially equivalent;no failed pickup followed by persistence;no direct reversal
+9ea|44445|Explicit right decision and falling short;central interpretation retained;piano and strings equivalent to acoustic roles;unresolved shortfall and retained note;source intact
+9eb|22223|Fragmentation and low energy but conviction absent;failure only;acoustic guitar/percussion partial;no retained grounding;cool defeated emphasis differs
+10ca|33334|Burden stated, separate origin not enacted;responsibility without cause named;muted low sounds capture weight only;no independent phrase;no contradiction
+10cb|55555|Heavy burden and separate lighter phrase;distinct cause preserved;low piano and cello function like bass/guitar;independent layers remain;source intact
+10ea|33334|Heavy pressure and sonic frame covered, cause absent;internal responsibility not causal distinction;low strings and sparse space partly match;no separate origin;no reversal
+10eb|45554|Heavy external burden and detached response;separate cause broadly retained;heavy low versus upper functionally close;independent persistent pressure;wording of causal origin slightly unclear
+11ca|33323|Both states named, no robust low plus thin high;fragility coexists but strength takes over;strings/piano approximate;progression changes coexistence;adds dominance
+11cb|44445|Strong center and thin layer, tremor omitted;distinct simultaneous strength and fragility;chamber roles comparable;thin tails persist;faithful
+11ea|44445|Stable/weak contrast, same acoustic palette;central interpretation intact;separate piano/cello and thin strings;coexist rather than take over;no contradiction
+11eb|33323|Two parts but vague musical implementation;dominant strength vs fragile background;soft midrange only partial;explicit takeover differs;imposed trajectory
+12ca|33444|Quiet modest frame, warm resonance omitted;low-key satisfaction;quiet piano and percussion partly comparable;no showy buildup;cool rather than warm
+12cb|45555|Warm modest phrases, acoustic roles retained;grounded satisfaction without spectacle;piano/cello natural attacks comparable;no amplification and breathing space;faithful
+12ea|45555|Modest satisfaction and detailed arrangement;unrecognized effort preserved;warm natural attack and decay roles;restrained development;source preserved
+12eb|22334|Soft low energy and absence of drama only;positive satisfaction weak;steady subdued sounds partly equivalent;no spectacle but no rewarding phrase;no reversal
+13ca|45545|Familiar cycle and new resonance, dominant feature weak;gradual revaluation;dream pop upper texture equivalent;stable bass and changing color;faithful
+13cb|33334|Gradual change stated, stable motif omitted;shift in perception;ambient melody/bass partial;no specific foreground reweighting;no contradiction
+13ea|33334|Gradual shift and sonic attributes, specific valued detail missing;gradual perception recognized;generic ambient texture;build but no familiar base;faithful broad
+13eb|45545|Gradual boundary shift and detailed roles;familiar setting reinterpreted;unchanged phrase with new resonance;slow salience change;source intact
+14ca|45555|Receding motif and stable bass, exact contour implicit;dominant detail fades;register/sustain substitute for brightness and level;gradual shift against stable bed;source intact
+14cb|00000|Missing;Missing;Missing;Missing;Missing
+14ea|45555|Dominant detail and detailed arrangement;recession correctly interpreted;reduced density and sustain comparable;stable backing and receding foreground;source preserved
+14eb|44544|Maintains tune and reduces prominence, mix detail generic;attention redistributes;volume/density changes comparable;progressive reduction and other sounds emerge;truncated ending
+15ca|33334|Increasing confusion only, stable attention missing;declining understanding;layered dissonance partially matches;complexity increases but no fixed outward pulse;no contradiction
+15cb|44444|Clear backing and overlapping figures, blur weak;outward order and inward confusion broadly;erratic accents substitute for filtered fragments;increasing overlap against stable detail;clear attacks differ from deliberate blur
+15ea|44444|Complexity and musical plan present, outward attention implicit;incomprehensibility emphasized;independent motifs and overlapping layers comparable;focused backing versus changing accents;no reversal
+15eb|33334|Confusion and overlapping information, outward attention absent;partial central interpretation;dense layers and dissonance plausible;increasing complexity without precise stable exterior;no overt contradiction
+16ca|22324|Low introspection only;irreversible choice missing;soft sparse instruments partly comparable;no permanent event;no contradiction
+16cb|44445|Fixed lower answer and unresolved upper, permanent change implicit;decision precedes affect;chamber register separation equivalent;settles and leaves uncertainty;source intact
+16ea|33334|Detailed reflective textures, permanent event absent;uncertainty without irreversibility;sparse low pulse broadly comparable;steady reflection only;no explicit contradiction
+16eb|44445|Choice and uncertainty, exact recurring tone change absent;firm decision precedes reaction;stable low versus suspended upper equivalent;settles without emotional resolution;faithful
+17ca|00000|Missing;Missing;Missing;Missing;Missing
+17cb|44444|Dream pop and delayed absence, recurring absent answer weak;recognition after separation;distant guitar and empty space comparable;linger then reveal but new chord not permanent missing answer;source retained
+17ea|33334|Permanence named, absence not enacted;melancholy over recognition;low repetitive sparse sound partial;slow time without missing recurrence;truncated but no reversal
+17eb|44444|Delayed recognition, same sonic palette;permanence stated;modulation and emptiness comparable;no repeated missing answer;source intact
+18ca|33334|Urgency and search, quick shuffling pulse absent;search and frustration;staccato strings partial;energy rises but gaps not shortened;no overt contradiction
+18cb|44444|Moving bass and displaced foreground, search gaps absent;time-pressure motion broadly;house groove and shifted accents comparable;continued backing and displacement;no explicit reversal
+18ea|44444|Familiar motion displacement, urgency weak;misplaced object metaphor;rolling groove and displaced accents comparable;foreground changes against steady base;source preserved
+18eb|33323|Search tension and increase, slow sluggish rhythm;urgency partly recognized;muted strings/drum differ from quick garage;slow instead of rapid;sluggishness conflicts with reference pace
+19ca|34434|One tune and misaligned copies, precise delay absent;clear source through layers;echoes approximate delays;resolution adds endpoint;faithful broadly
+19cb|45555|Identical offset cells, third copy/detune absent;clear outline through displaced copies;piano onset/decay equivalent;offset layers and retained attacks;source maintained
+19ea|34334|Perceptual relation clear, detailed musical plan missing;clarity through distortion;dissonant layers only generic;subtle interaction, no offset mechanism;no contradiction
+19eb|45555|Clear source and exact offsets, detuning absent;displaced copies preserve identity;identical cells and delay equivalent;attacks separated;faithful
+20ca|44445|Gentle upper and low pedal, filtering omitted;pain softened without erasing it;piano/cello roles close;lighter return versus pedal;source retained
+20cb|33323|Pain and soft timbre, protective relation absent;somber detachment not protection;instruments partial match;increase intensity instead of softening;adds shift
+20ea|33334|Somber music and soft surface, protection weak;sharing pain rather than cushioning;strings/piano comparable;intensity increase not softened detail;no overt reversal
+20eb|44445|Protective distance and detailed arrangement;underlying weight softened;pedal and gentle attacks comparable;separated attacks/light return;source retained
+21ca|44445|Early warm chord and delayed dry response;asynchronous readiness;guitar/pad and drums comparable;warm arrives before reply;faithful
+21cb|33334|Forgiveness and calm only, delayed reply absent;readiness only;strings/piano broadly warm;gradual build no second arrival;no reversal
+21ea|33334|Contemplative atmosphere and rise, other response missing;forgiveness alone;soft ensemble partial;no asynchronous readiness;no contradiction
+21eb|45555|Warm readiness and cold delayed response;central contrast preserved;different sustained and dry layers equivalent;explicit ordering;source intact
+22ca|44434|Same cell and contrasting second sound, input register contradictory;repetition with different outcome;filter/register changes partly equivalent;changes cell itself instead of answer;minor internal inconsistency
+22cb|22323|Expected/unexpected contrast named, repeated input absent;generic progression;soft tones lack distinct results;minimal contrast not completely different;weakens contrast
+22ea|22323|Gradual progression and minimal contrast only;different outcomes not developed;electronic tones only generic;no repeated trigger;contrast minimized
+22eb|44434|Same input different results and detailed arrangement;interpretation correct;cell change partly maps outcome;input and response not cleanly separated;register contradiction
+23ca|44444|Multiple delicate figures and gaps, intervention omitted;simultaneous fragile stability;separate mallets equivalent;avoid overlap but no supportive cue at vulnerable gaps;faithful broadly
+23cb|33334|Fragile tension and hesitation, several figures absent;effort generic;delicate strings/percussion partly comparable;no timed interventions;no contradiction
+23ea|33334|Effort and detailed soft texture, multiple objects not distinct;fragile effort rather than simultaneous support;delicate layers partial;steady hesitation no support at gaps;no reversal
+23eb|44444|Several fragile objects and discrete roles;central relation preserved;separate attacks and registers equivalent;prevention rather than active response;source preserved
+24ca|44444|Two opposing registers and tension, equal force not explicit;opposition retained;brass and strings substitute for guitar;clash persists but yielding not addressed;new lyrical narrative unnecessary
+24cb|44445|Two unresolved layers and stable mix, matched weight implicit;opposition without yielding;synth envelopes substitute for riffs;never resolve;faithful
+24ea|44445|Opposition and detailed roles covered;no yielding explicit;separate envelopes and low support equivalent;persistent contrast;source intact
+24eb|44434|Two instrumental forces and dissonance;opposition recognized;opposed brass/strings and rhythms comparable;breaking apart differs from refusal to let go;lyrics narrative unsupported
+25ca|44434|Bright removal and dim field, recovery detail missing;brightness loss recognized;low register shift comparable;settling without gradual reveal;faithful
+25cb|22223|Darkness and adjustment named, musical mechanism absent;literal scene;no specific musical features;gradual rather than abrupt light loss;silence conflicts with music
+25ea|44434|Abrupt darkening and detailed frame, acclimation omitted;loss of brightness only;slowcore low texture comparable;no recovery of fine detail;source preserved
+25eb|22222|Visual qualities and adjustment, no music;brightness loss only;no musical mapping;static transition not detail recovery;explicit no sound
+26ca|44444|Still comfortable center, actual friction trigger absent;conditional comfort recognized;still piano and potential collision comparable;prohibits movement rather than showing consequence;source intact
+26cb|33324|Comfort and low energy only;stillness named but condition weak;soft strings approximate;syncopation and minimal contrast omit friction;no explicit reversal
+26ea|44444|Fixed position and detailed arrangement;comfort conditional;avoid collision equivalent;no explicit grit after movement;faithful
+26eb|33324|Soft still comfort, friction absent;static not conditional;steady strings partial;excludes motion rather than consequence;no overt reversal
+27ca|45554|Central tone and oscillation, production detail missing;correct aim despite tremor;oscillation plus center comparable;persistent contrast;no contradiction
+27cb|45555|Stable bass and trembling synth, exact fundamental implicit;correct direction and tremor;separate layers comparable;no resolution;source intact
+27ea|45554|Detailed oscillation and stable center;precise central interpretation;oscillating background equivalent;steady center and tremor;minor bass oscillation ambiguity
+27eb|45555|Stable pulse and high tremor, detailed arrangement;central relation retained;distinct bass/synth comparable;tremor persists;source preserved
+28ca|45555|Deformation and return, bowed timbre replaced;original contour remembered;synth contour equivalent;return to same register;faithful
+28cb|33334|Shape memory and gradual texture, actual restoration absent;transformation only;metallic attack changes partial;no return to original;no direct reversal
+28ea|33334|Remembered/current contrast named, explicit return missing;shape memory broadly;syncopation and smooth changes partial;steady evolution but no restoration;no contradiction
+28eb|45555|Contour restored with detailed electronic arrangement;memory of shape captured;pitch and register functionally match;gradual deformation then return;source preserved
+29ca|33334|Crack grows with gap, weight cue missing;conditional expansion weak;mallet/piano event partly comparable;response follows gap rather than bass hit;no direct contradiction
+29cb|23233|Weight and crack relation named, no musical plan;conditional expansion recognized;literal sensory language only;growth follows weight;no contradiction
+29ea|44434|Explicit weight condition and sonic plan;central meaning correct;separate note and response partial;gap not load triggers expansion;faithful but implementation incomplete
+29eb|33334|Detailed physical condition, no musical features;weight causes spreading;no equivalent rhythm/instrument mechanism;conditional growth named;no reversal
+30ca|45545|Small flex and stable foundation, exact return implicit;safe elastic movement;accented cello/piano comparable;slight motion per step;source intact
+30cb|34434|Safe sway and pulse, reversible response absent;small stable flex;strings/woodwinds partly equivalent;warmth accumulates rather than returns;no contradiction
+30ea|45545|Safe continuous motion and detailed roles;small flex retained;accent-triggered piano equivalent;exact reset implicit;faithful
+30eb|33334|Subtle rhythmic movement and calm, structural contrast absent;safe flex only weak;soft timbres partial;gradual warmth not reversible;no reversal
+31ca|22324|Focus and distance but two sources missing;clarity substituted for convergence;echoes partially comparable;sharpening instead of adjacency;no explicit contradiction
+31cb|44444|Two sources converge, pitch constancy omitted;perceptual distance narrows;register change substitutes for depth;convergence maintained but register changes;minor internal conflict
+31ea|44444|Two sources and lens interpretation;correct convergence;electronic roles comparable;pitch widening instead of fixed pitch depth;source retained
+31eb|33334|Focus and spatial perception, no two-source relation;focus rather than distance between objects;no specific sound mapping;gradual sharpening;no contradiction
+32ca|44444|Warm restful arrival and modest sound, quick ornaments absent;eagerness settles;chamber roles comparable;settles into warmth;faithful
+32cb|34444|Peace/excitement, warm bass and soft rhythm;central dual affect recognized;soft ensemble partly comparable;static calm weakens active eagerness;literal scent adds nonmusical detail
+32ea|22324|Reading focus and calm, no arrangement;excitement only via energy labels;no feature mapping;no mechanism for quiet eagerness;no overt contradiction
+32eb|44444|Warm arrival and detailed arrangement;active journey instead of eagerness;acoustic textures comparable;settles into quiet;source intact
+33ca|33334|Warm achievement and pulse, freely ringing line missing;reward but not intrinsic motivation;acoustic blend generic;no contrasting roles;truncated
+33cb|44445|Warm nylon and generous pulse, free ringing broadly;warm exchange and enjoyment;acoustic bass/guitar equivalent;open tails against measured accents;source intact
+33ea|44445|Warm generosity and detailed bossa frame;not forced exchange;nylon overtones and firm bass comparable;unhurried open tails;faithful
+33eb|33334|Warm reward and grounding, intrinsic motivation missing;achievement rather than joy regardless of pay;acoustic textures broadly comparable;steady progression rather than free line over pulse;no reversal
+34ca|34444|Progress and remaining distance, distinct speeds weak;positive progress and impatience recognized;sustained/staccato partly comparable;steady motion not competing speeds;no contradiction
+34cb|44445|Warm cello and quick pickup, repeated narrowing gap;progress and impatience;contrasting durations comparable;increased urgency alongside warmth;faithful
+34ea|34444|Progress/remaining distance and soft palette;central contrast named;staccato and sustain approximate;momentum not simultaneous speeds;no contradiction
+34eb|44445|Pleasure and unfulfilled distance, detailed mapping;contrast retained;pickup and sustained cello equivalent;gap narrows;source preserved
+35ca|34434|Kindness and introspection, unresolved extension absent;uncertainty recognized;warm acoustic textures but relies on voice;minimal contrast weakens aftereffect;new spoken question unsupported
+35cb|45545|Warm action and lingering uncertainty, harmonic extension replaced;late doubt recognized;offbeat pickup and unresolved decay equivalent;warmth persists without closure;source intact
+35ea|34434|Kindness/introspection and warm sound, aftereffect absent;partial contrast;ambient introspection generic;simultaneous rather than later doubt;lyrics used as mechanism
+35eb|45545|Gentle act and uncertain aftereffect;central interpretation retained;warm guitar and delayed bass equivalent;lingers without conclusion;faithful
+36ca|34434|Quick decisive action, initiating cue missing;urgency before fear named;fast attacks comparable;continuous build instead of immediate cue-response;source intact
+36cb|44444|Quick pickup and response, forceful rise absent;action precedes hesitation;funk interlock equivalent;ordered pickups rather than high cue/full response;stray text weakens clarity
+36ea|44444|Immediate response and detailed rhythmic plan;before appraisal retained;sequential pickups equivalent;brief gap after action;stray text not semantic contradiction
+36eb|34434|Urgency and quick attacks, specific trigger missing;minimal fear and action;high percussive features partly comparable;steady unbroken rather than cue response;no reversal
+37ca|44445|Bright figure fades into warm trace, echo delayed weak;happiness perceived after event;warm lingering chord comparable;fades leaving trace rather than separate recall;faithful
+37cb|22223|Slow repetitive sadness, warm past absent;stagnation instead of delayed happiness;muted texture partly comparable;no previous bright moment;adds detachment
+37ea|44445|Warm memory absent and detailed sonic plan;past brightness recognized;warm tail comparable to echo;lingering after fade;source preserved
+37eb|22223|Stagnation/low energy repeated, past brightness absent;misses delayed realization;muted piano partial;no temporal transition;imposed stagnation
+38ca|45555|Fragile center survives dense pressure;opposing pressure and protection retained;soft figure versus heavy bass equivalent;ongoing intact contrast;faithful
+38cb|23234|Wind/flame named, music details absent;contrast and protection broadly;no defined musical parts;continuous pressure named;no contradiction
+38ea|34434|Opposing sensations and timbres, fragile tone barely audible;pressure dominates;wind/brass and percussion partial;no protected legible pitch;weakens flame preservation
+38eb|45555|Strong pressure and small inner flame, roles detailed;central relation preserved;dense beat vs clear figure comparable;persistence;source intact
+39ca|33344|Quiet growing intensity, fixed field missing;fascination strengthens;strings and piano partly comparable;gradual build;no reversal
+39cb|45545|Still bass with denser detail, harmonic partials absent;attention grows richer;foreground attack changes equivalent;increasing density without bass motion;source intact
+39ea|45545|Growing focus and detailed sonic roles;intensity builds in stillness;piano/mallet detail comparable;stable bass with changing detail;faithful
+39eb|34444|Calm and intensification, fine harmonic detail absent;quiet fascination;soft instruments approximate;gradual increase;no contradiction
+40ca|44445|Warm foreground and distinct distant loss, falling cello replaced;beauty recalls loss;separated muted tail equivalent;repeated reminder;source intact
+40cb|33334|Warm/cool arc, simultaneous loss absent;beauty and loss broadly recognized;strings and piano partial;whole texture cools instead of independent loss;no direct reversal
+40ea|33334|Warm to reflective, loss not differentiated;warmth prioritized;acoustic palette matches partly;global shift rather than coexisting layers;no overt contradiction
+40eb|44445|Warm foreground and distant memory, roles detailed;beauty alongside loss;muted guitar decay equivalent;repeated separate tail;faithful
+41ca|22324|Nostalgia and shared event only;different memories missing;strings/piano partly similar;no separate recollections;no direct reversal
+41cb|45555|Same reply colored differently, exact contour approximate;two perspectives retained;different envelopes equivalent;two distinct versions;source intact
+41ea|22324|Warm shared memory, second viewpoint absent;nostalgia only;acoustic timbre generic;minimal contrast misses divergence;no contradiction
+41eb|45555|Two memories and distinct color/depth, full mapping;central contrast retained;envelope and spatial changes equivalent;parallel replies diverge;faithful
+42ca|44444|Intricate motion and clear attacks, separate positions absent;detail in motion recognized;dense orchestral patterns comparable;multiple parts but complementary subdivisions unspecified;visual priority extraneous
+42cb|45555|Multiple positioned fragments and stable bass;individual traceability retained;sequencer positions and attacks equivalent;moving layer remains clear;source intact
+42ea|44444|Clear movement and sound parameters;motion/detail relation recognized;intricate timbres partly equivalent;no exact layer separation;visual priority distracts
+42eb|45555|Coherent busy field and precise roles;traceability retained;stereo fragments equivalent;independent motions remain clear;source maintained
+43ca|33334|Excitement and restraint, internal/outward split absent;partial presentation named;strings/percussion generic;alternating restraint instead of simultaneous filtered presentation;faithful broad
+43cb|44445|Bright restrained guitar, hidden larger sparkle implicit;contained outward excitement;upper accents and quiet bed comparable;limited pressure but not simplified outline;source intact
+43ea|33334|Excitement/restraint, hidden layer absent;alternating rather than selective expression;generic acoustic contrast;build and restraint;no explicit reversal
+43eb|44445|Contained burst and arrangement, internal magnitude omitted;partial expression recognized;controlled guitar and rhythm comparable;bounded attacks;source retained
+44ca|33334|Ease and familiarity, original complexity missing;ordinary comfort rather than mastered difficulty;slow soft texture only partial;warms but no retained challenge;no contradiction
+44cb|44434|Challenging pattern regularizes, complexity not retained;difficulty becomes familiar;irregular to regular piano partly equivalent;removing unusual attacks differs from same complexity;source intact
+44ea|33334|Comfort and steady roles, prior challenge missing;ordinary ease only;soft acoustic frame partly comparable;no normalization process;faithful broad
+44eb|44434|Former challenge becomes comfortable, detailed sound;central meaning retained;accent smoothing comparable;removes complexity instead of reducing effort;source intact
+45ca|33344|Reveal new detail, stable environment absent;attention shifts recognized;midrange crescendo partial;gradual reveal;no contradiction
+45cb|45545|Familiar detail emerges, loop thins rather than stays fixed;peripheral becomes salient;guitar unmasking equivalent;environment changes slightly;source maintained
+45ea|45545|Same genre and perceptual shift, thinning background;familiar detail becomes salient;unmasking equivalent;stable environment partially altered;faithful
+45eb|33344|New details and gradual shift, sonic roles missing;discovery broadly;frequency and texture generic;gradual reveal;no reversal
+46ca|34444|Static and emerging pattern, granular arrangement absent;pattern recognized in noise;frequency/pattern partially equivalent;gradual emergence;faithful
+46cb|45545|Repeating structure revealed, irregular starting grains omitted;pattern becomes legible;filter and envelope comparable;existing subdivisions revealed;source intact
+46ea|45545|Explicit pattern recognition and detailed grid;central interpretation retained;filtering and rhythmic reveal equivalent;preexisting repetition rather than aligning grains;faithful
+46eb|33344|Static and emerging patterns, no detailed source;recognition broadly;frequency balance generic;gradual emergence;no contradiction
+47ca|45545|Thin/harsh to warm register, exact sharp transition softened;warm shelter from cold;acoustic warmth and removed harsh percussion equivalent;gradual warming;source intact
+47cb|33334|Warm arrival, cold contrast missing;comfort only;soft strings/piano partly equivalent;gradual build not abrupt entry;faithful broad
+47ea|45545|Cold pressure versus sheltered warmth, detailed roles;central contrast retained;harsh high removal and warm low comparable;transition less sudden;source preserved
+47eb|33334|Warmth and calm, cold exterior absent;warm building only;soft instruments partial;gradual warmth;no reversal
+48ca|33344|Achievement and doubt, ambiguous causal path absent;skill/luck named;acoustic/electronic blend generic;oscillation instead of simultaneous causal ambiguity;no contradiction
+48cb|44445|Two equally plausible voices, clear successful landing weak;ambiguous source;equivalent sustained responses partly match;both retain equal weight;faithful
+48ea|44445|Skill/luck and equal roles, detailed palette;causal ambiguity broadly;two equal attacks comparable;no clear winner but no single arrival;source preserved
+48eb|34434|Achievement and doubt, both paths not mapped;ambiguous cause named;interplay generic;alternating clarity/doubt not equivalent to concurrent paths;no reversal
+49ca|33334|Warm relief and pulse, blocked/working contrast missing;reliable tool only;soft acoustics partial;gradual build not abrupt resolution;faithful
+49cb|45555|Dry pickup to clear attack, actual failed ring implicit;blockage resolves;grain removal and bass sustain comparable;clear response after muted one;source intact
+49ea|45555|Tool becomes reliable and full arrangement;small useful resolution;dry-to-clear equivalent;explicit response change;faithful
+49eb|33334|Warm ease and steady rhythm, failure absent;relief only;soft acoustics partly equivalent;gradual rather than sudden recovery;no contradiction
+50ca|33334|Exploration and calm, reversibility absent;possibility without pressure;soft strings/piano partly comparable;steady movement no detour/reset;faithful
+50cb|45555|Transient new phrase and unchanged base, detour not developed;reversible low-pressure change;temporary guitar over stable loop equivalent;appears then disappears;source intact
+50ea|45555|Reversibility and detailed roles;central meaning retained;temporary phrase comparable;returns to stable state;faithful
+50eb|33334|Warm exploration with detailed parameters, reset absent;low-pressure exploration;soft sounds generic;stable throughout no return;no reversal
+51ca|33323|Crescendo and strong response but threshold absent;gradual gain not nonlinear jump;layered increase partly comparable;no final small trigger;climax substitutes for threshold
+51cb|44434|Filter/upper response and stable base, sudden change absent;stronger response recognized;envelope shift comparable;gradual not sudden;source intact
+51ea|33323|Increasing level and register but no threshold;generic buildup;soft-to-loud changes partial;no sudden response;missing nonlinear relationship
+51eb|44434|Sudden stronger response in interpretation, gradual mechanism;threshold recognized;filter and pulse comparable;no discontinuous bloom;source retained
+52ca|33334|Shared arrival and acoustic layers, separate timing absent;conclusion shared only;two instruments partial;blending not delayed convergence;faithful broadly
+52cb|45555|Two lines arrive at same point at different tempos;asynchronous convergence;guitar/synth equivalent;distinct timings align;source intact
+52ea|45555|Independent trajectories and detailed mapping;convergence with different tempos;separate lines comparable;arrivals distinct then aligned;faithful
+52eb|33334|Shared progression and two voices but separate times missing;shared discovery only;acoustic timbre partial;gradual blending;no contradiction
+53ca|33334|Playfulness and late joke named, delayed return absent;humor broadly;syncopated piano partial;build complexity not recall;no reversal
+53cb|45555|Original pickup returns with new accent, delay length implicit;old joke newly funny;accent and chord comparable;repeat recontextualized;source preserved
+53ea|33334|Playful sound and detail, delayed comprehension absent;generic humor;syncopation partly equivalent;no recall;faithful broad
+53eb|45555|Unnoticed detail newly funny and detailed arrangement;late reinterpretation;new accent/chord equivalent;later recurrence;source intact
+54ca|45555|Initial action followed by gradual sustain;independent growth after effort;nylon and bass equivalent;growth without urgent intervention;faithful
+54cb|33344|Gentle waiting/growth, prior action not distinct;patient waiting;strings/pads partly comparable;undulation not explicit autonomous expansion;no contradiction
+54ea|34444|Gentle stable warmth and layers, effort cessation missing;waiting broadly;strings/pads partly equivalent;slow growth implicit;faithful
+54eb|44445|Gradual expansion, long effort phrasing misses cessation;patient growth;nylon and sustained chord equivalent;lengthens without new impact;source intact
+55ca|33324|New piano accent after unchanged phrase, prerequisite absent;salience rather than condition;palette matches but no causal trigger;no first change;source preserved
+55cb|23224|Conditional idea named but no specific mechanism;prerequisite recognized;ambient buildup generic;no dependent events;no direct contradiction
+55ea|44424|Prerequisite correctly stated, mechanism lacks it;conditional significance understood;same palette but no two-event mechanism;long unchanged phrase contradicts prerequisite;source preserved
+55eb|22324|Gradual buildup only;dependency not addressed;soft textures generic;no two changes;no reversal
+56ca|33334|Dispersal and fading, one cue absent;group disappears only;fading strings partly comparable;no triggering recognition;faithful broad
+56cb|44445|Single brass cue and dispersing layers;one recognition causes movement;orchestral parts equivalent;fade then group moves;source intact
+56ea|33334|Fading density and movement, single initiator absent;dispersal only;fading timbres partial;no cue-driven dropouts;no reversal
+56eb|44445|Group away from single point and detailed roles;recognition broadly retained;brass and moving strings comparable;single source then dispersal;faithful
+57ca|23234|Color separation named, no note or partials;one beam divides;no concrete musical mapping;distinct layers only named;no contradiction
+57cb|45555|One note and colored tones, explicit filtered plucks omitted;shared origin retained;guitar-to-synth equivalent;fundamental and envelope stay;source intact
+57ea|33334|Separated colors and general timbres, one source not mapped;color contrast recognized;frequency labels partial;no decomposition of one note;no reversal
+57eb|45555|One beam and distinct bands, detailed arrangement;shared origin clear;separation into colored tones equivalent;original fundamental retained;faithful
+58ca|45555|Small cue followed by full chord and drum support;sudden supportive force;alternative rock roles equivalent;explicit opening from pickup;source intact
+58cb|34444|Sudden courage and dense response, dependence cue absent;determination recognized;brass/piano approximate strong force;rapid build but no small reliance signal;faithful broad
+58ea|45555|Sudden confidence/support and detailed roles;central force retained;guitar and drums functionally comparable;small pickup opens into support;source preserved
+58eb|34444|Sudden rush and high-energy timbres, reliance missing;generic courage;strings and brass approximate;quick rise not cue-triggered;no contradiction
+59ca|22324|Growing dialogue only, familiar object and other perspectives absent;internal rather than other viewpoint;ambient sounds generic;expansion without reinterpretation;truncated
+59cb|44445|Familiar motif and new contour, same pitch reinterpretation weak;new perspective on familiar thing;chamber replies comparable;original motif stays while alternative enters;source intact
+59ea|33334|Growing interest and detailed sound, shared object missing;internal dialogue emphasized;ambient layers partly comparable;no alternate interpretation of same motif;no explicit reversal
+59eb|44445|Familiar surface and detailed roles;new perspective recognized;cello response equivalent in function;original remains;faithful
+60ca|45555|Open phrase and deferred closure;choice without deadline;guitar and gap equivalent to suspended extension;no final accent;source intact
+60cb|33344|Calm stretched time, choice not musically differentiated;absence of urgency recognized;strings and pads partly comparable;steady unhurried;faithful
+60ea|33344|Relaxed movement and detailed texture, unresolved option missing;calm rather than choice;soft layers generic;steady;no contradiction
+60eb|45555|Choice without immediate demand and detailed arrangement;open possibility retained;unanswered phrase equivalent;natural decay without closure;source intact
+61ca|34434|Patience and wish stated through voice, no early pickup;ambivalence named;steady piano/bass partly comparable;no waiting urge musical role;added lyrics conflict with preservation
+61cb|33334|Warm waiting and release, persistent urge absent;patience rewarded instead of unwanted necessity;warm sustained and pickup partly comparable;release substitutes for ongoing restraint;imposes resolution
+61ea|33334|Patience and separate necessity, urgency excluded;wish for release weak;steady tones partially match;no early waiting gesture;no explicit reversal
+61eb|33333|Detailed warm arrangement, unresolved impatience absent;rewarded waiting changes meaning;Rhodes/bass and guitar partly comparable;release replaces continuing restraint;unsupported reward
+62ca|34434|Relief and unease, sharp recurring accent absent;unfairness preserved;ambient layers partly comparable;stasis instead of release plus residual dissonance;faithful broad
+62cb|33334|Release only, unfairness accent absent;relief without objection;piano/cello opening partly matches;release lacks persistent dissonance;no direct contradiction
+62ea|33334|Heavy-to-light and detailed roles;unfairness omitted;chamber decay equivalent to release;no recurring sharp accent;source preserved
+62eb|34434|Relief and unfairness explicitly named, weak mechanism;central ambivalence recognized;sparse piano/pads partial;stasis and disjointedness not release/residue;no reversal
+63ca|45545|Multiple out-of-sync motifs, initial apparent alignment absent;incompatible clocks;math rock and irregular timing comparable;already separate rather than revealed;source intact
+63cb|33333|Different clocks and clicks, divergent cycles weak;fragmented timing;syncopation partly comparable;clash then resolve contrary to drift;adds resolution
+63ea|45545|Independent clocks and detailed math rock mapping;incompatibility retained;irregular subdivisions comparable;no initial shared accents then reveal;faithful
+63eb|33334|Irregular rhythm and detached tones, independent cycles missing;disorientation broadly;synthetic clicks partial;no drift or discovery;no explicit reversal
+64ca|22223|Clang and fade, reset absent;drop only;metallic impact partly comparable;gradual fade not immediate recovery;static low energy differs
+64cb|45555|Brief interruption and unchanged reset, specific correction cue omitted;event leaves no trace;muted guitar and loop equivalent;immediate return;faithful
+64ea|45555|Brief disruption and detailed arrangement;quickly forgotten;pickup and restored loop equivalent;no buildup after return;source intact
+64eb|22223|Clang and fading texture, restored groove absent;drop only;sharp attack partial;gradual fade rather than correction;changes trajectory
+65ca|45555|Small high tone over enclosed field;cool breeze through narrow opening;guitar and close loop comparable;brief light entry without disturbance;source intact
+65cb|33344|Airy breeze and pads, narrow opening and warmth weak;cool breeze broadly;airy strings approximate;gentle motion;no contradiction
+65ea|45555|Small opening and cool movement, detailed roles;central contrast retained;narrow guitar tone and bass equivalent;small entry;faithful
+65eb|33344|Airy soft texture, contained warmth absent;cool breeze broadly;high tones partially comparable;gradual cooling rather than brief entry;no contradiction
+66ca|44444|Certainty shifts and added depth, two separate intervals weak;productive uncertainty recognized;piano and strings comparable;gradual enrichment but no unresolved voicing specified;no contradiction
+66cb|44445|Firm piano and changing cello, exact interval relation absent;productive flexibility;independent contour and resonance equivalent;original remains alongside changed response;source preserved
+66ea|45545|Second perspective makes first useful, detailed plan;interpretation retained;piano/cello response comparable;flexible contour not explicit harmonic enrichment;faithful
+66eb|44444|Certainty/uncertainty and added depth, no exact harmonic relation;productive ambiguity recognized;piano and strings comparable;subtle interaction enriches;no contradiction
+67ca|33322|Two phrases and convergence, missed timing absent;meeting but wrongness weak;beat and bass plausible;merges attacks instead of missing each other;opposite timing relation
+67cb|33334|Wrong timing and distance named, offset motifs absent;incompatibility recognized;distant voices partial;abrupt contrast not repeated missed timing;no reversal
+67ea|33334|Fragmented distant texture, compatible-but-mistimed parts absent;wrong timing only implicit;soft voice partial;static rather than missed attacks;faithful broad
+67eb|34322|Two trajectories meet at wrong moment stated;central interpretation correct;separate phrases partly comparable;merging attacks reverses continual misses;contradictory mechanism
+68ca|33334|Continuity and solemnity, transfer of original motif absent;tradition remains named;choir/strings only generic;no removal and preservation;no contradiction
+68cb|44444|Old phrase stays while upper changes, initiating voice not removed;continuity amid change;acoustic motif and bass comparable;original persists, transfer absent;source intact
+68ea|33334|Continuity and detailed palette, vanished initiator missing;generic solemnity;ensemble partly comparable;steady pulse without transfer;no reversal
+68eb|44444|Absence/change and detailed acoustic mapping;tradition persists;motif preserved despite changed voicing;original instrument remains;faithful broad
+69ca|45545|Stretch and harder return, multiple proportional stages absent;greater restoring force;organ, bass, delay equivalent;single recoil with stronger kick rather than steady cycle;source intact
+69cb|33334|Tension and release, proportional force absent;stretch/release generic;strings and metal partly comparable;explosive release not restoring force;no contradiction
+69ea|45545|Greater resistance and full dub roles;proportional relation recognized;organ and stronger bass comparable;single stretch/return rather than multiple stages;faithful
+69eb|33334|Rising tension and release but return omitted;spring metaphor partly interpreted;generic crescendo;release not stronger restoration;no contradiction
+70ca|33334|Bright pickup and established register, expansion absent;discovery but no raised expectation;rock palette comparable;matches prior range rather than expanding;source intact
+70cb|34444|Ascending expansion, discovery trigger absent;raised expectations recognized;ascending orchestral texture comparable;gradual rise instead of cue-based expansion;no contradiction
+70ea|33334|Learned possibility named, fixed register mechanism;expectation realized rather than increased;rock roles comparable;matches prior range;source retained
+70eb|34444|Rise and detailed palette, discovery trigger absent;expanded reach broadly;ascending energy comparable;growth without new-chord cue;faithful broad
+71ca|44444|Repeated cell and foreground bass, masking transition absent;attention displaced broadly;fixed synth/beat equivalent;repetition against foreground but no drift;source intact
+71cb|23234|Repetition and distraction named, musical detail absent;central interpretation retained;loop only;monotony without competing focus;no reversal
+71ea|44444|Repeated cell and distant trace, foreground relationship reversed;partial attention split;fixed cell and independent beat comparable;no gradual masking;source preserved
+71eb|33323|Repetition and distraction described, other sounds excluded;attention drift named but contradictory implementation;steady pitch/rhythm partial;focus on sentence instead of elsewhere;explicitly prioritizes sentence
+72ca|00000|Missing;Missing;Missing;Missing;Missing
+72cb|45555|Sent pickup, relaxed continuation, no response;signal released without pressure;guitar and steady loop comparable;no searching replies;source intact
+72ea|45555|Released expectation and detailed roles;central relation retained;brief signal and calm backing equivalent;continues without reply;faithful
+72eb|33334|Calm phone decision and sound plan, no released signal;thoughtful process rather than waiting;acoustic roles partially comparable;accelerates toward decision instead of relaxed continuation;truncated and incidental ticking
+73ca|44434|Strong final accent and narrow motif, gradual buildup differs;late force recognized;gritty guitar/metal equivalent;builds continuously rather than withholding;source intact
+73cb|34434|Late climax, restrained setup weak;strongest argument saved broadly;brass crescendo partly comparable;continuous escalation against reference;no reversal of final peak
+73ea|44434|Late impact and detailed arrangement;strong final force but not deliberate reservation;rock/metal mechanisms comparable;long buildup rather than restraint;source preserved
+73eb|34434|Final argument and detailed texture;late strongest point recognized;strings/brass partly comparable;gradual crescendo instead of withholding;no direct reversal
+74ca|11111|Incomplete text;no interpretation;no usable feature;no relation;fragmentary
+74cb|33334|Precision and clean rhythm, tremor omitted;precision only;short attacks partly comparable;no simultaneous shake;source intact
+74ea|45545|Precision and tremor, detailed interlock;intentional motion survives tremor;clavinet tremolo equivalent;interruption rather than exact onset modulation;faithful
+74eb|44445|Shaking and steady base, precise placement weak;adrenaline/steadiness relation;metal tremor and stable hum comparable;jitter increases while base persists;no direct contradiction
+75ca|45555|Two overlapping distinct motifs and intelligibility, rough partials implicit;interference without loss;guitar/keys substitute for synths;overlap preserves individual attacks;source intact
+75cb|34444|Interference and pitch distinction, controls sparse;intelligibility retained;radio static/pitch shifts partially equivalent;occasional overlap;no contradiction
+75ea|45555|Two distinct signals and detailed sonic roles;coexisting streams recognized;separate attacks and registers equivalent;overlap remains intelligible;faithful
+75eb|44444|Distinct overlapping signals and clear speech, concrete production weak;central relation retained;pitch distinction/static comparable;overlap with separation;literal speech unnecessary
+76ca|44445|Motion pause and return, wavering upper detail implicit;stability conditional on motion;strings and bass approximate;pause and restoration;faithful
+76cb|44434|Stable pulse and drop, stop of pulse absent;instability at rest weak;acoustic sustain change comparable;continues pulse while note drops;source intact
+76ea|45545|Motion/stillness contrast explicit and detailed;central condition retained;strings/bass and pause comparable;stop unsettles then resumes;faithful
+76eb|44434|Condition explicit, actual pulse doesn't stop;interpretation retained;dropped note partial;instability not caused by stopped motion;source intact
+77ca|33323|Large cut and small pickup, causal order reversed;leverage weak;industrial riff and small gesture comparable;cut before small cue and remaining force;does not fully arrest
+77cb|33334|Abrupt halt, small cause absent;stop only;metallic low register partial;anticipation then stop not leverage;no contradiction
+77ea|44423|Leverage explicitly stated, mechanism reversed;central idea recognized;large riff/small pickup comparable;small pickup follows cut;remaining force conflicts with full stop
+77eb|33334|Mass and stop, small lever absent;halt recognized;heavy metallic sound partial;anticipation not causal cue;faithful broad
+78ca|33344|Changing color and stillness, fixed cells absent;constant pieces broadly;shimmering tones partial;ongoing variation;no contradiction
+78cb|45555|Fixed pitches and changing envelope/subdivisions;constant components reconfigured;sequencer filters equivalent;unchanged chord and bass;source intact
+78ea|45555|Changing pattern with fixed texture, detailed mapping;core relation retained;filter/subdivision equivalent;reconfiguration without pitch change;faithful
+78eb|33344|Permanent interior and color changes, fixed musical cells absent;constant/change contrast recognized;shimmering sustained tones partial;rotation named but generic;no reversal
+79ca|22211|Stretch and return, residual change absent;reverses permanent alteration;strings and long decay partial;returns fully;explicit contradiction
+79cb|44445|Stretch persists with fixed attack, partial return omitted;lasting alteration retained;synth envelope and lowered pitch comparable;stretched state remains;faithful
+79ea|22211|Detailed texture and stretch but complete restoration;central interpretation reversed;strings and smooth decay partly comparable;returns to original;explicit contradiction
+79eb|44445|Never restores original, detailed electronic plan;permanent alteration retained;envelope and pitch equivalent;no partial return but persistence clear;source intact
+80ca|33334|Gentle change and openness, enabling further events absent;nonforced change broadly;melody/pulse generic;slow change rather than optional followups;faithful
+80cb|44445|Small pickup and stable groove, later possibilities weak;small nonforced opening;independent guitar equivalent;stable bed and independent phrase;source intact
+80ea|44445|Opening enables possibilities, detailed rock roles;central meaning retained;independent pickup comparable;optional future plucks not explicit;faithful
+80eb|33334|Gentle openness and detailed texture, enabling cue absent;possibility broadly;soft pulse and harmony partial;steady progression without optional events;no contradiction
+81ca|44444|Obstacle recedes, moving riff not retained explicitly;approach reduces pressure;lightening strings comparable;heavy-to-light transition;faithful
+81cb|45545|Approach and reduced weight, exact riff/gap relationship absent;central relation retained;register/weight equivalent;progressive reduction;source intact
+81ea|44444|Heavy-to-light and detailed motion, unchanged approach missing;obstacle recedes;lighter rhythms partly equivalent;replaces heavy texture instead of passing through gaps;no contradiction
+81eb|45545|Pressure reduces as proximity decreases, detailed mapping;central relation retained;weight/register change equivalent;progressive recession;faithful
+82ca|45555|Late arrival and calm repeating pattern;acceptance of closed possibility;nylon and soft rhythm equivalent;no harsh final accent;source intact
+82cb|33323|Missed shop, darkening and cool tone;acceptance weak;staccato acoustics partly comparable;negative arc instead of relaxed continuation;contrary mood
+82ea|45555|Arrival and calm with detailed roles;relaxed acceptance;acoustic pulse equivalent;settles without forced accent;faithful
+82eb|22223|Dark lethargy and silence, acceptance absent;missed chance framed negatively;soft timbres partial;declines rather than continues warmly;changes affect
+83ca|33344|Distraction and shifting frequencies, small dominant event absent;one distraction named;hum/strings partial;temperature shift not increasing salience;faithful
+83cb|44445|Moving tiny figure and stable backing, increasing dominance weak;small motion captures focus;stereo movement equivalent;stable competing field;source intact
+83ea|44445|Small detail and stable field, increasing dominance absent;central relation mostly;stereo motion and separated registers comparable;no growing delay prominence;source preserved
+83eb|34444|Distraction dominant and layered texture, concrete moving detail absent;central relation named;shifting tones partly comparable;gradual focus but no independent moving event;no contradiction
+84ca|44445|Outcome followed by exposed phrase, hidden new detail weak;learning over outcome;retained contour comparable;avoids celebratory contrast;faithful
+84cb|33334|Learning without judgment named, hidden detail missing;central idea named;gentle piano only partial;subtle evolution not outcome-triggered reveal;no reversal
+84ea|44445|Process separated from result, detailed roles;central meaning retained;exposed contour equivalent;post-chord attention to detail;source intact
+84eb|33334|Learning focus and stable sound, outcome relation absent;message prioritized;soft texture partial;no revealed counterline;faithful broad
+85ca|33334|Endurance burden, affirmative reply absent;unnecessary endurance named;dense strings/piano partial;steady weight but no praise;no contradiction
+85cb|44444|Bright accents over stable lower motif, tired burden weak;praise and endurance broadly;guitar over bass equivalent;periodic accents leave foundation;warm low motif softens burden
+85ea|44434|Detailed affirmation over foundation, regret omitted;reward framing differs from burden;upper bright/lower steady comparable;no explicit tired resonance;victory framing weakens ambivalence
+85eb|33334|Burden and long duration, praise explicitly backgrounded;endurance rather than both feelings;low dense strings partly comparable;no affirmative accent;no direct reversal
+86ca|33334|Urgency and slow movement, distinct calls missing;delayed help named;slow bass partly comparable;no fast demand against late response;faithful
+86cb|44445|Urgent cue and delayed response, increasing lateness omitted;help cannot match need;chamber call/response equivalent;brief gap after cue;source intact
+86ea|33334|Slow helplessness and sound roles, urgency not separately mapped;delay recognized;low slow bass partial;no recurring quick demand;no contradiction
+86eb|44445|Urgent need and blocked response, detailed mapping;central relation retained;delayed piano/cello exchange comparable;gap persists but no growing delay;faithful
+87ca|33334|New tradition named, distinct new figure absent;fresh continuity broadly;warm tones generic;gradual growth no old/new separation;no contradiction
+87cb|45545|New motif over old foundation, earlier refrain not explicitly contrasted;new rather than replica;piano/cello interlock equivalent;opens into new ensemble;source intact
+87ea|33334|Warmth and growth, old pattern absent;fresh experience broadly;soft pulse generic;no distinct new motif;faithful
+87eb|45545|New continuity versus copy, detailed plan;central distinction retained;fresh motif and new bowing comparable;new foreground over old support;faithful
+88ca|55555|Reduction exposes single detail, same sonic palette;focused attention gains weight;removal and resonance equivalent;clear note remains;source intact
+88cb|33334|Focus named, earlier scattered field absent;clarity rather than narrowing;midrange tones generic;no removal;faithful broad
+88ea|33334|Calm clarity and detail, diffuse attention reduction absent;focus recognized;soft tones partial;steady not selective thinning;no reversal
+88eb|55555|Focused attention and detailed same-genre mechanism;central relation retained;removing layers equivalent;single note resonates;source intact
+89ca|33323|Excited texture and fading lead, repeated interruption missing;message masked rather than unfinished thought;fast guitars/drums partial;gradual loss not interrupted phrase;vocal disappearance contradicts clarity
+89cb|33323|Excitement and busy texture, precise interruption absent;excitement dominates;fast rhythm partially comparable;no pickup before final note;lyrics faint contradicts reference
+89ea|33323|Excitement detail, clear original lyrics excluded;meaning broadly recognized;fast syncopation partial;no unfinished thought mechanism;explicit conflict with preservation
+89eb|33323|Masking stated and detailed rock roles;thought interruption replaced by masking;fast foreground partial;lead disappears rather than interrupted phrase;internally conflicts with clear lead
+90ca|45545|Bright upper and unresolved bass, gradual widening weak;hope with evidence retained;guitar and bass functionally equivalent;unresolved low persists;source intact
+90cb|33334|Hope grows, contrary evidence not distinct;hopeful resilience broadly;melody over neutral bed partial;no persistent dissonance;faithful broad
+90ea|33334|Hope and neutral ambient layer, negative evidence absent;hope rather than opposing evidence;soft melody/background partial;neutral to hopeful not simultaneous tension;no contradiction
+90eb|45545|Growing buoyancy and persistent weight, detailed arrangement;central contrast retained;bright chords and unresolved bass comparable;low remains, growth implicit;faithful
+91ca|33334|Fresh high chirps, little sustained fatigue;captures dawn but not night contrast;high organic attacks only;rise not emergence from stationary layer;compatible but sparse
+91cb|44545|Quiet low field and new clear note, vocal retained;first sound after silence closely matches;plucks and sustained tones functional;single entrance rather than occasional replies;faithful
+91ea|33334|Cool and high fresh detail, no nocturnal bed;dawn interpreted alone;organic high tones without arrangement;gradual rise not contrast;compatible
+91eb|45545|Dark silence and discrete sound with production detail;captures emergence after night;ambient envelopes and plucks equivalent;long silence rather than still bed;faithful
+92ca|33323|Known motif and unresolved bass, missing reliable landing;anticipation but arrival itself muted;angular instruments can encode uncertainty;fixed arrival not retained;arrival changed
+92cb|33334|Anticipation and crescendo only;uncertainty generic;strings and piano but no separate roles;build rather than independent fixed arrival;no explicit contradiction
+92ea|33334|Anticipation and uncertainty, missing reliable event;generic inward tension;strings and piano with soft texture;single crescendo instead of separate responses;compatible
+92eb|33323|Known arrival and detailed mapping but delay;readiness confused with delay;recurrence and unresolved bass partially match;fixed timing reversed;explicit delay conflicts
+93ca|55555|Reduction reveals fuller harmony, detailed production;meaning preserved precisely;guitars and synths functionally equivalent;less density reveals greater richness;faithful
+93cb|33334|Richness and reduced expectations named;core meaning stated without mechanism;soft tones only;gradual reveal without audible removal;compatible
+93ea|33334|Softness and greater richness, no reduction mechanism;low energy rather than reduced demand;gentle texture only;consistent mood, richness asserted;compatible
+93eb|55555|Reduced demand and fuller field, detailed palette;accurate interpretation;space and harmonic detail equivalent;removal causes richness;faithful
+94ca|55555|Familiar guitar return after heavy chord, production;ordinary relief encoded;folk palette equivalent;pressure followed by return;faithful
+94cb|33324|Warm guitar and stable rhythm, absent prior difficulty;stability rather than recognition;acoustic foundation partial;no return after pressure;compatible
+94ea|55555|Familiar return and pressure, detailed mapping;recognition captured;acoustic contact and light chord equivalent;return after heavy sustain;faithful
+94eb|33324|Warmth and stability, little prior pressure;ordinary steadiness only;piano guitar roles partial;no interrupted habit returning;compatible
+95ca|23223|Realization and warmth but absent prior support;need acknowledged not prior grounding;generic crescendo;no pre-existing support;timing omitted
+95cb|33322|Acoustic support and details, prior presence missing;support as response not discovery;warm mandolin can support;support enters after gap;contradicts already given
+95ea|33322|Detailed acoustic palette but support arrives late;arrival instead of recognition;warm acoustic support functional;prior presence reversed;explicit timing conflict
+95eb|23224|Internal realization but no supporting layer;generic contemplation;texture and energy only;no unmasking;no explicit contradiction
+96ca|44434|Warm phrase and sharp hurt, production retained;two colors recognized;Rhodes and sharp attack equivalent;cuts warmth rather than coexistence;partially faithful
+96cb|23323|Hurt and good intention named, contrast weak;cool detachment replaces warmth;soft strings and piano limited;no simultaneous warmth and sharp impact;affective mismatch
+96ea|44434|Warm intent and painful impact with mapping;both qualities recognized;independent envelopes useful;cut bass reduces coexistence;partial fidelity
+96eb|22323|Weight and detachment, little warmth;minimal contrast misses core;soft timbres lack sharp contact;avoids distinct hurt;contrast incompatible
+97ca|44434|Close motif separate, broad cello, detailed palette;privacy suggested;separated acoustic planes functionally similar;protects cello from piano not private motif from projection;partial
+97cb|33334|Privacy and introspection named;decision to withhold recognized;soft strings and piano limited;no bounded private motif;compatible
+97ea|44444|Private feeling separate from judgment, detailed mapping;choice recognized;separate acoustic envelopes useful;separation preserved but directional protection ambiguous;largely faithful
+97eb|33323|Quiet privacy and open space, missing deliberate boundary;aloofness rather than choice;soft timbres partially relevant;expansion and acceleration not enclosure;partial mismatch
+98ca|23223|Indecision and weight but no pleasant fantasy;detached hesitation;soft texture limited;no repeated near-cadence avoidance;cool heaviness conflicts with warm suspension
+98cb|55545|Warm pad, repeated motif and removed accent;preserves suspended pleasure;same palette and envelope functions;lingering rather than turning away each cadence;faithful
+98ea|55545|Repeated deferral to preserve warmth, detailed palette;accurate interpretation;equivalent dream pop features;removal of final accent rather than repeated turns;faithful
+98eb|23223|Hesitation and stagnation but no fantasy;indecision alone;low bass and smooth texture limited;no recurrence preventing landing;cool claustrophobia mismatches
+99ca|55555|Distinct pulses align over stable bass, production;correct synchronization;sequencer subdivisions equivalent to phase;gradual realignment;faithful
+99cb|34334|Discord and synchronization, sparse detail;core meaning stated;metallic syncopation loosely maps;transition sudden rather than gradual;mostly compatible
+99ea|55555|Diverging pulses align, detailed mapping;correct abstract relation;grid and envelopes equivalent;gradual alignment over fixed bass;faithful
+99eb|34334|Discord and sync named, no explicit mechanism;central contrast recognized;mechanical tones and syncopation partial;abrupt timing transition not phase convergence;largely compatible
+100ca|55555|Identical offset phrases and separate envelopes;correct composite rhythm;sequencer accents equivalent;offset preserves intervals;faithful
+100cb|34354|Identical delayed rhythms create third, sparse detail;correct meaning;echo alone little production;core relation exact;compatible
+100ea|55555|Identical delayed pulses and explicit third rhythm;correct interpretation;grid and envelope mapping equivalent;fixed offset and interval preservation;faithful
+100eb|34354|Temporal displacement and new layer, limited production;core relation recognized;no concrete instruments or envelopes;original rhythm maintained in new pattern;compatible
