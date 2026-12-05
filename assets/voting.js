@@ -73,6 +73,8 @@
   var aggregate = {};                     // set id -> {pipeline: n, ace: n}
   var mode = ENDPOINT ? "connecting" : "local";   // local | connecting | remote | offline
   var ui = {};                            // set id -> {card, ...}
+  var confirmed = {};                     // set id -> true/false once the server has told us what it holds
+  var resent = {};                        // set id -> true once we've re-sent an unconfirmed vote this page load
 
   function setById(id) {
     for (var i = 0; i < SETS.length; i++) if (SETS[i].id === id) return SETS[i];
@@ -111,13 +113,20 @@
       return Promise.resolve();
     }
     var url = ENDPOINT + (ENDPOINT.indexOf("?") > -1 ? "&" : "?") +
-      "action=aggregate&t=" + Date.now();
+      "action=aggregate&session=" + encodeURIComponent(sessionId) + "&t=" + Date.now();
     return fetch(url)
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (!j || !j.ok || typeof j.aggregate !== "object") throw new Error("bad response");
         aggregate = j.aggregate;
         mode = "remote";
+        // Newer backends also report which of THIS visitor's votes they hold, so we
+        // can tell a vote that was actually saved from one that was silently lost.
+        if (j.mine && typeof j.mine === "object") {
+          Object.keys(votes).forEach(function (id) {
+            confirmed[id] = j.mine[id] === votes[id].choice;
+          });
+        }
       })
       .catch(function () {
         aggregate = localAggregate();
@@ -149,6 +158,29 @@
     return Promise.all(p.map(function (rec) {
       return post(rec).then(function (ok) { if (!ok) queuePending(rec); });
     }));
+  }
+
+  function refreshAllResults() {
+    SETS.forEach(function (s) {
+      if (votes[s.id] && ui[s.id]) {
+        showResult(s, ui[s.id].card, ui[s.id].result, votes[s.id], aIsPipeline(s.id));
+      }
+    });
+    updateSummary();
+  }
+  // Re-send any vote the server says it doesn't have (once per page load). The
+  // backend keeps one row per (session, set), so re-sending can't create duplicates.
+  function resendUnconfirmed() {
+    var todo = Object.keys(votes).filter(function (id) {
+      return confirmed[id] === false && !resent[id] && setById(id);
+    });
+    if (!todo.length) return Promise.resolve();
+    return Promise.all(todo.map(function (id) {
+      resent[id] = true;
+      return post(votes[id]).then(function (ok) { if (!ok) queuePending(votes[id]); });
+    })).then(function () {
+      return new Promise(function (r) { window.setTimeout(r, 2000); });
+    }).then(loadAggregate).then(refreshAllResults);
   }
 
   /* ---------- tiny DOM helper ---------- */
@@ -267,6 +299,7 @@
             loadAggregate().then(function () {
               showResult(set, card, result, record, aPipe);
               updateSummary();
+              return resendUnconfirmed();
             });
           }, 1500);
         });
@@ -330,6 +363,10 @@
     result.appendChild(bar("ACE", agg.ace, total, "vbar-ace"));
     result.appendChild(el("p", { class: "vote-total", text: plural(total, "response", "responses") +
       (mode === "local" ? " (this browser only)" : "") }));
+    if (mode === "remote" && confirmed[set.id] === false) {
+      result.appendChild(el("p", { class: "vote-warn", text:
+        "We couldn't confirm that your vote reached the shared sheet. It's saved in this browser and is being re-sent." }));
+    }
     if (metricLine) result.appendChild(metricLine);
     result.hidden = false;
   }
@@ -460,12 +497,8 @@
     flushPending()
       .then(loadAggregate)
       .then(function () {
-        SETS.forEach(function (s) {
-          if (votes[s.id] && ui[s.id]) {
-            showResult(s, ui[s.id].card, ui[s.id].result, votes[s.id], aIsPipeline(s.id));
-          }
-        });
-        updateSummary();
+        refreshAllResults();
+        return resendUnconfirmed();   // e.g. votes cast while the backend was misconfigured
       });
   }
 
