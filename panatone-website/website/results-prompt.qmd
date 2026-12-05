@@ -1,0 +1,135 @@
+---
+title: "Prompt results"
+subtitle: "Did fine-tuning make the prompts better?"
+---
+
+All numbers are from **100 held-out test statements** that no model saw in training. Scores are 1 to 5, assigned by an LLM judge with a written rubric (see [how it was tested](prompt-algorithm.qmd#how-we-tested-it)).
+
+## Summary
+
+- **Better alignment.** All three fine-tuned models beat both the pretrained Qwen they started from and ACE-Step's prompt formatter on **semantic** and **musical** alignment. The paired differences below all exclude zero.
+- **Closer to the targets.** All three beat pretrained Qwen on BERTScore, ROUGE, and the target-agreement rubric.
+- **Audible Sensation led on alignment.** It scored **4.60 semantic** and **4.81 musical**, up **1.08** and **1.36** points over pretrained Qwen. Musical alignment improved more than semantic alignment for every strategy.
+- **Proper format.** Pretrained Qwen almost never wrote a caption within the required 431 to 512 characters (0 to 2%). The fine-tuned models did 79 to 85% of the time.
+
+## Semantic and musical alignment
+
+Does the final caption keep the statement's meaning (**semantic**), and would its musical instructions plausibly express it (**musical**)? The judge saw only the statement and the caption.
+
+```{=html}
+<div class="score-chart"><h4>Semantic alignment (1 to 5)</h4>
+<div class="sbar-row"><span>SC · Qwen</span><div class="sbar-track" role="img" aria-label="SC · Qwen 3.97 out of 5"><div class="sbar-fill sbar-qwen" style="width:79.4%"></div></div><span class="sbar-val">3.97</span></div>
+<div class="sbar-row"><span>SC · PanATone</span><div class="sbar-track" role="img" aria-label="SC · PanATone 4.54 out of 5"><div class="sbar-fill sbar-panatone" style="width:90.9%"></div></div><span class="sbar-val">4.54</span></div>
+<div class="sbar-row"><span>AS · Qwen</span><div class="sbar-track" role="img" aria-label="AS · Qwen 3.52 out of 5"><div class="sbar-fill sbar-qwen" style="width:70.4%"></div></div><span class="sbar-val">3.52</span></div>
+<div class="sbar-row"><span>AS · PanATone</span><div class="sbar-track" role="img" aria-label="AS · PanATone 4.60 out of 5"><div class="sbar-fill sbar-panatone" style="width:92.0%"></div></div><span class="sbar-val">4.60</span></div>
+<div class="sbar-row"><span>MB · Qwen</span><div class="sbar-track" role="img" aria-label="MB · Qwen 3.65 out of 5"><div class="sbar-fill sbar-qwen" style="width:73.0%"></div></div><span class="sbar-val">3.65</span></div>
+<div class="sbar-row"><span>MB · PanATone</span><div class="sbar-track" role="img" aria-label="MB · PanATone 4.44 out of 5"><div class="sbar-fill sbar-panatone" style="width:88.9%"></div></div><span class="sbar-val">4.44</span></div>
+<div class="sbar-row"><span>ACE-Step (prompt formatter)</span><div class="sbar-track" role="img" aria-label="ACE-Step (prompt formatter) 2.51 out of 5"><div class="sbar-fill sbar-ace" style="width:50.2%"></div></div><span class="sbar-val">2.51</span></div>
+</div>
+<div class="score-chart"><h4>Musical alignment (1 to 5)</h4>
+<div class="sbar-row"><span>SC · Qwen</span><div class="sbar-track" role="img" aria-label="SC · Qwen 3.79 out of 5"><div class="sbar-fill sbar-qwen" style="width:75.7%"></div></div><span class="sbar-val">3.79</span></div>
+<div class="sbar-row"><span>SC · PanATone</span><div class="sbar-track" role="img" aria-label="SC · PanATone 4.61 out of 5"><div class="sbar-fill sbar-panatone" style="width:92.2%"></div></div><span class="sbar-val">4.61</span></div>
+<div class="sbar-row"><span>AS · Qwen</span><div class="sbar-track" role="img" aria-label="AS · Qwen 3.45 out of 5"><div class="sbar-fill sbar-qwen" style="width:69.1%"></div></div><span class="sbar-val">3.45</span></div>
+<div class="sbar-row"><span>AS · PanATone</span><div class="sbar-track" role="img" aria-label="AS · PanATone 4.81 out of 5"><div class="sbar-fill sbar-panatone" style="width:96.3%"></div></div><span class="sbar-val">4.81</span></div>
+<div class="sbar-row"><span>MB · Qwen</span><div class="sbar-track" role="img" aria-label="MB · Qwen 3.63 out of 5"><div class="sbar-fill sbar-qwen" style="width:72.7%"></div></div><span class="sbar-val">3.63</span></div>
+<div class="sbar-row"><span>MB · PanATone</span><div class="sbar-track" role="img" aria-label="MB · PanATone 4.68 out of 5"><div class="sbar-fill sbar-panatone" style="width:93.6%"></div></div><span class="sbar-val">4.68</span></div>
+<div class="sbar-row"><span>ACE-Step (prompt formatter)</span><div class="sbar-track" role="img" aria-label="ACE-Step (prompt formatter) 2.98 out of 5"><div class="sbar-fill sbar-ace" style="width:59.6%"></div></div><span class="sbar-val">2.98</span></div>
+</div>
+```
+
+<p class="pt-note">ACE-Step is one baseline shared by all three strategies. Each strategy's bars are PanATone against the pretrained Qwen given the same instructions.</p>
+
+### How big are the differences?
+
+Differences are PanATone minus the baseline, averaged over matched statements. The 95% intervals come from a bootstrap that resamples whole **families** of related statements (25 families), so they don't treat related statements as independent.
+
+| Strategy | vs. | Semantic: difference (95% CI) | Musical: difference (95% CI) |
+|:--|:--|:-:|:-:|
+| Semantic Core (SC) | Qwen | +0.57 (0.32 to 0.84) | +0.82 (0.64 to 1.02) |
+| Semantic Core (SC) | ACE-Step | +2.03 (1.90 to 2.17) | +1.63 (1.50 to 1.76) |
+| Audible Sensation (AS) | Qwen | +1.08 (0.84 to 1.34) | +1.36 (1.20 to 1.55) |
+| Audible Sensation (AS) | ACE-Step | +2.09 (1.93 to 2.27) | +1.83 (1.72 to 1.96) |
+| Musical Behavior (MB) | Qwen | +0.79 (0.56 to 1.02) | +1.05 (0.81 to 1.27) |
+| Musical Behavior (MB) | ACE-Step | +1.93 (1.76 to 2.11) | +1.70 (1.55 to 1.84) |
+
+## Agreement with the reference targets
+
+Alongside the rubric, we measured how closely each model's extraction and caption match the held-out reference. ACE-Step is not included because it has no extraction task and the references are strategy-specific.
+
+| Strategy | Model | BERTScore F1: extraction | BERTScore F1: caption | Rubric: extraction | Rubric: caption |
+|:--|:--|:-:|:-:|:-:|:-:|
+| SC | Qwen | 0.523 | 0.496 | 3.09 | 2.95 |
+| SC | PanATone | 0.665 | 0.615 | 3.79 | 3.75 |
+| AS | Qwen | 0.531 | 0.493 | 3.19 | 3.05 |
+| AS | PanATone | 0.703 | 0.650 | **4.27** | **4.23** |
+| MB | Qwen | 0.565 | 0.503 | 3.10 | 3.02 |
+| MB | PanATone | **0.708** | **0.660** | 3.99 | 3.99 |
+
+<p class="pt-note">Bold marks the best PanATone value in each column. BERTScore uses a DeBERTa encoder. Reference agreement shows correspondence to our targets, not that a caption is the one right answer.</p>
+
+::: {.callout-note collapse="true" title="ROUGE scores"}
+ROUGE measures surface word overlap, which is why it is low even for good captions: many different wordings are valid. F1 scores:
+
+| Strategy | Model | Part | ROUGE-1 | ROUGE-2 | ROUGE-L |
+|:--|:--|:--|:-:|:-:|:-:|
+| SC | Qwen | extraction | 0.225 | 0.069 | 0.159 |
+| SC | PanATone | extraction | 0.415 | 0.142 | 0.291 |
+| SC | Qwen | caption | 0.136 | 0.008 | 0.097 |
+| SC | PanATone | caption | 0.335 | 0.070 | 0.224 |
+| AS | Qwen | extraction | 0.266 | 0.088 | 0.182 |
+| AS | PanATone | extraction | 0.457 | 0.187 | 0.335 |
+| AS | Qwen | caption | 0.145 | 0.006 | 0.100 |
+| AS | PanATone | caption | 0.382 | 0.108 | 0.264 |
+| MB | Qwen | extraction | 0.288 | 0.089 | 0.201 |
+| MB | PanATone | extraction | 0.478 | 0.196 | 0.348 |
+| MB | Qwen | caption | 0.184 | 0.012 | 0.120 |
+| MB | PanATone | caption | 0.391 | 0.113 | 0.285 |
+:::
+
+## Following the format
+
+Every model was instructed to write one caption of 431 to 512 characters. That range is a project choice for our generator, not a universal limit.
+
+| Model | Caption in 431 to 512 characters | Caption at most 512 characters | Mean caption length (characters) |
+|:--|:-:|:-:|:-:|
+| ACE-Step | 38% | 39% | 596 |
+| SC · Qwen | 0% | 96% | 212 |
+| SC · PanATone | 80% | 99% | 458 |
+| AS · Qwen | 0% | 97% | 212 |
+| AS · PanATone | 79% | 93% | 470 |
+| MB · Qwen | 2% | 92% | 290 |
+| MB · PanATone | 85% | 94% | 468 |
+
+## Which strategy is "best"?
+
+It depends on what you measure, and the data doesn't support a single winner.
+
+- **Audible Sensation** had the highest semantic and musical rubric means.
+- **Musical Behavior** had the highest BERTScore agreement with its targets and the best caption-length compliance (85%).
+- Each strategy is scored against **different targets** and in separate judging sessions, so these cross-strategy rankings are descriptive, not tests of superiority.
+
+The three also capture different readings of one statement, which people can legitimately disagree about. That is what our small human study found.
+
+## A small human study (before fine-tuning)
+
+Before building the fine-tuned models, we ran a preliminary study to see whether the three interpretation strategies mattered. **Twelve participants** rated audio for **ten user statements** (480 audio ratings and 360 prompt ratings on a five-point scale). The audio was generated by ACE-Step from *Happy Birthday*, using each strategy's prompt or the raw statement.
+
+| | Direct statement | Semantic Core | Audible Sensation | Musical Behavior |
+|:--|:-:|:-:|:-:|:-:|
+| Mean audio alignment | 2.99 | **3.17** | 3.07 | 3.06 |
+| Mean prompt alignment | n/a | 3.27 | 3.36 | **3.42** |
+
+- Every strategy scored higher on audio alignment than prompting with the raw statement (small differences, from a small study).
+- For **8 of the 10 statements**, each strategy was preferred by at least one participant, so no single interpretation suits everyone.
+- Of 53 comparable choices, **73.6%** picked a different favorite for the audio than for the written description. How well a prompt reads and how well it sounds are different questions.
+
+## Caveats
+
+- **Text, not audio.** These results judge captions. They do not show that the resulting *music* is better; our human study predates fine-tuning and used the original prompts.
+- **One judge.** A single LLM judge scored the rubrics, without independent calibration against human raters, and model identities were not hidden throughout.
+- **Synthetic, project-authored data**, with a small team review. Human editing of training data is not the same as human evaluation of outputs.
+- **One ACE-Step configuration** was used, and the same ACE-Step outputs are reused across the three strategy comparisons, so they aren't independent replicates.
+
+Full per-criterion scores, per-item ratings and the exact judging protocol are in the [repository](https://github.com/elywang394/panatone-ai/tree/main/PanATone_Evaluation_Documentation).
+
+Next: [hear the music pipeline and vote →](results-generation.qmd)

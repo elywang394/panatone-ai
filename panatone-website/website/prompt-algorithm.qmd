@@ -1,0 +1,107 @@
+---
+title: "Prompt algorithm"
+subtitle: "How the three PanATone models were built and tested"
+---
+
+## The idea
+
+A person might say *"make it sound like a prism separating one beam into distinct colors."* A music generator cannot act on that sentence directly. **PanATone** is a set of three fine-tuned language models that translate such a statement into an explicit, actionable **music-generation prompt**, one that names harmony, rhythm, instrumentation, dynamics and production.
+
+```{mermaid}
+flowchart LR
+  U["User statement<br/>(subjective, indirect)"] --> M["Fine-tuned Qwen2.5-3B-Instruct<br/>one LoRA adapter per strategy"]
+  M --> E["Extracted information<br/>meaning + musical reasoning"]
+  E --> C["Final caption<br/>431 to 512 characters"]
+  C --> G["Music generator<br/>e.g. ACE-Step"]
+```
+
+Each model returns two sections: an **extraction** that reasons from the statement to musical decisions, and a single-line **final caption**, the actual prompt, written to preserve the original sung tune.
+
+## Three ways of interpreting a statement
+
+The same statement can be understood in different ways, so we trained three models, each with a different interpretation strategy grounded in music-perception research.
+
+| Strategy | Interprets the statement as... | Grounded in | Extraction sections |
+|:--|:--|:--|:--|
+| **Semantic Core (SC)** | emotional meaning and relationships, mapped to a musical identity | links between musical cues and perceived emotion (Eerola et al., 2013; Juslin & Lindström, 2010) | Semantic understanding · Musical identity and feature mapping · Musical interaction and development · Prioritization and exclusions |
+| **Audible Sensation (AS)** | a sensory experience (weight, space, texture, motion), turned into sound design | metaphors of musical motion and cross-modal associations (Johnson & Larson, 2003) | Perceptual qualities · Sonic identity and feature mapping · Sensory interaction and development · Prioritization and exclusions |
+| **Musical Behavior (MB)** | behavior: agency, control, restraint, pace, tension, direction | the shared dynamic structure of music and movement (Sievers et al., 2013) and musical motion as agency and effort (Hatten, 2012) | Behavioral character · Musical behavior and feature mapping · Instrumental interaction and development · Prioritization and exclusions |
+
+### Same statement, three interpretations
+
+These are the *target* captions from our held-out test set, the kind of output each model is trained to produce.
+
+**Statement:** "Make it sound like a prism separating one beam into distinct colors."
+
+```{=html}
+<div class="pt-caption-box"><span class="pt-cap-label">Semantic Core caption</span>Baroque-pop: harpsichord-like plucked keys, chamber strings, melodic bass and light percussion. Introduce a short keyboard interval cell, then distribute its notes among independent string voices in ascending registers. Retain the original chordal aggregate beneath them. Give each countermelody a distinct register and articulate ornamental figures clearly. No unrelated melody per color. Detailed chamber-like sound with the vocal centered and its original melody preserved. <span class="pt-note">(476 characters)</span></div>
+<div class="pt-caption-box"><span class="pt-cap-label">Audible Sensation caption</span>Melodic IDM, built around precisely clipped sequencer voices, pitched granular synths, defined electronic bass and detailed grid-like percussion. Introduce a single pitched synth attack, then fan its chord partials into separately filtered plucks across registers and stereo positions, preserving their original onset and composite pitch shape. Use precise stereo placement and controlled short electronic decay. Keep the source vocal tune and words intact. <span class="pt-note">(457 characters)</span></div>
+<div class="pt-caption-box"><span class="pt-cap-label">Musical Behavior caption</span>Baroque-pop, built around articulated plucked keys or piano, chamber strings, melodic bass and light percussion in a clear measured ensemble. State a short keyboard interval cell, then distribute its notes to independent string parts; let each develop a distinct rhythm while their combined pitches retain the original harmonic aggregate. Keep individual string entrances and key releases precise. Give each contrapuntal voice a distinct register. Keep the source vocal tune and words intact. <span class="pt-note">(492 characters)</span></div>
+```
+
+
+## Building the dataset
+
+No existing music-language dataset pairs subjective statements with supervised musical interpretations (MusicCaps and MusicBench, for example, do not), so we built one.
+
+- **Size.** Three datasets of **760 examples** each, covering **15 semantic categories**. All three share identical statements; only the targets differ by strategy.
+- **Splits.** **600 train / 60 validation / 100 test** per strategy, split by *family*: groups of related, contrastive statements are kept together so no family crosses splits. Contrastive families push the model to respond to meaning, not just shared words.
+- **Each example** holds a user statement, the target extraction, and the target caption (431 to 512 characters), plus metadata (id, family, category, split, strategy).
+- **Creation.** The examples were generated with an LLM (GPT-6.2), then reviewed, edited and structurally validated by the team. Structural checks are recorded in [`dataset_structural_verification.json`](https://github.com/elywang394/panatone-ai/blob/main/PanATone_Evaluation_Documentation/datasets/dataset_structural_verification.json).
+
+## Fine-tuning
+
+**Qwen2.5-3B-Instruct** was chosen as a resource-feasible instruction-following backbone. Because our human-checked data is small, we fine-tuned with **LoRA** (Low-Rank Adaptation), which freezes the original weights $W_0$ and learns a small low-rank update:
+
+$$W = W_0 + \frac{\alpha}{r}\,BA$$
+
+The loss is cross-entropy over **response tokens only**, so the model learns to write good interpretations and captions rather than to reproduce the prompt:
+
+$$\mathcal{L} = -\frac{1}{N}\sum_{t\in\mathcal{R}} \log p_\theta(z_t \mid z_{<t})$$
+
+| Setting | Value |
+|:--|:--|
+| LoRA rank *r* / scaling *α* / dropout | 16 / 32 (= 2*r*) / 0.05 |
+| Adapted layers | attention and feed-forward projections (q, k, v, o, gate, up, down) |
+| Optimizer | AdamW, weight decay 0.01, gradient clipping at 1.0 |
+| Learning rate | 2×10⁻⁵, 5% warmup, linear decay to zero |
+| Training | 5 epochs, effective batch size 4 (token-weighted gradient accumulation), seed 42 |
+| Checkpoint choice | by validation (output structure, caption length, completion; lower validation loss breaks ties), never by test score |
+
+A higher rank needed more aggressive and less consistent early stopping and slightly lowered performance, so we kept rank 16. Fine-tuning cut test cross-entropy from 2.833 to 0.833 (SC), 2.626 to 0.628 (AS), and 2.631 to 0.590 (MB).
+
+## How we tested it
+
+Every model was run on the **same 100 held-out statements**, compared against:
+
+- **Pretrained Qwen2.5-3B-Instruct**, given the same strategy-specific instructions, to isolate what fine-tuning added.
+- **ACE-Step 5Hz LM 4B**, a music-specific prompt formatter, run with its native formatting instructions.
+
+We then asked three separate questions rather than blending them into one score.
+
+| Check | Question | How it's measured |
+|:--|:--|:--|
+| **1. Target agreement** | Does the output match what the held-out target says? | BERTScore (DeBERTa), ROUGE-1/2/L, and a five-criterion LLM rubric (T1 to T5: coverage, interpretation, musical features, relationships, accuracy). Qwen vs PanATone only. |
+| **2. Semantic alignment** | Does the final caption preserve the statement's meaning? | Five-criterion rubric (S1 to S5: central meaning, emotional nuance, relationships, temporal/conditional meaning, fidelity). The judge sees only the statement and the caption. |
+| **3. Musical alignment** | Would these musical instructions plausibly express that experience? | Six-criterion rubric (M1 to M6: feature selection, specific correspondence, interaction, development, coherence, actionability). Same inputs as check 2. |
+
+Rubric criteria are scored 1 to 5 by **GPT-6.2** with written evidence for each score, and averaged per dimension. Matched-statement differences use a **family-cluster bootstrap** (10,000 resamples) so related statements aren't treated as independent.
+
+## Caveats
+
+- These are **text-level** evaluations. They measure whether captions are faithful and musically plausible, **not** how the resulting audio sounds.
+- A single LLM judge scored the rubrics, and it was not independently calibrated against human raters. Model identities were not fully hidden from the judge throughout.
+- The training data is synthetic and project-authored. Team review and editing of it is distinct from human evaluation of outputs.
+- The ACE-Step comparison reflects one configuration. Its captions are scored as generated, not truncated.
+
+## Go deeper
+
+The repository holds the full protocol, rubric, exact system prompts, datasets, training code, raw outputs and per-item scores:
+
+- [Methodology and references](https://github.com/elywang394/panatone-ai/blob/main/PanATone_Evaluation_Documentation/01_Methodology_and_References.md)
+- [Rubric and judging guidelines](https://github.com/elywang394/panatone-ai/blob/main/PanATone_Evaluation_Documentation/02_Rubric_and_Judging_Guidelines.md)
+- [Exact generation prompts for each strategy](https://github.com/elywang394/panatone-ai/blob/main/PanATone_Evaluation_Documentation/03_Original_Generation_Prompts.md)
+- [All three strategies compared](https://github.com/elywang394/panatone-ai/blob/main/PanATone_Evaluation_Documentation/07_All_Three_Strategies_Comparison.md)
+- [Training code](https://github.com/elywang394/panatone-ai/tree/main/PanATone_Evaluation_Documentation/training_code)
+
+Next: [see the results →](results-prompt.qmd)

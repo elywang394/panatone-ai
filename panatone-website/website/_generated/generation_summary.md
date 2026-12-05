@@ -1,0 +1,3 @@
+- **Overall:** the pipeline was closer than ACE-Step on at least 2 of 3 metrics for **5 of 8** style audios.
+- **Titles that name a genre** (Disco, Lo-Fi, Rock): pipeline closer on **1 of 3**.
+- **Titles that name no genre** (Cute Cats, Jingle Bells, Mistletoe, Poppin, Spooky): pipeline closer on **4 of 5**.

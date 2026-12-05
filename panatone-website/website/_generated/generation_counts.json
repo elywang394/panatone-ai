@@ -1,0 +1,12 @@
+{
+  "total": 8,
+  "pipeline_closer": 5,
+  "explicit_genre": {
+    "pipeline_closer": 1,
+    "total": 3
+  },
+  "no_explicit_genre": {
+    "pipeline_closer": 4,
+    "total": 5
+  }
+}

@@ -1,0 +1,82 @@
+---
+title: "PanATone"
+subtitle: "Semantic style to musical translation, and algorithmic approaches to style transfer"
+toc: false
+---
+
+::: {.pt-hero}
+<p class="pt-tagline">Can you describe the sound you want the way you'd describe a feeling, "like it's being played in an old library", and get music that actually delivers it? And can the *style* of one song be lifted out and applied to another, with the tune still recognizable?</p>
+:::
+
+*Stanford CS230 project by Shivani Mruthyunjaya and Erin Wang.*
+
+## Why this project?
+
+Music generation systems have opened up creativity to people with little musical training. But people describe what they want in **subjective, experiential terms**, while today's systems such as MusicLM and MusicGen expect **explicit musical attributes**: genre, instrumentation, tempo. Without knowing which musical characteristics would realize an intention, people are limited in how they can express themselves. Prior work also finds that underspecified prompts lead to degraded audio quality (Gonzales & Rudzicz, 2024).
+
+We explored two questions:
+
+1. **Can a language model translate a subjective statement into a useful musical prompt?**
+2. **Can the style of a single reference song be extracted and applied to another song, while keeping the melody recognizable?** Discerning what makes a song sound uniquely like *that* song is something people still do far better than software, so we treated it as a test of whether style is computable at all.
+
+## What we built
+
+::: {.pt-grid}
+::: {.pt-card}
+### 1. PanATone prompt models
+Three independently fine-tuned **Qwen2.5-3B-Instruct** models, each reading a subjective statement through a different lens: **Semantic Core** (emotional meaning), **Audible Sensation** (sensory perception), and **Musical Behavior** (behavioral dynamics). Each outputs an interpretation and a music-generation prompt.
+
+[How it was built and tested →](prompt-algorithm.qmd){.pt-more}
+:::
+
+::: {.pt-card}
+### 2. A style-transfer pipeline
+A pipeline built from scratch, with no training, that takes a **content audio** and a **style audio**, extracts the content melody, and re-renders it with the style audio's instrumentation, harmony voicings, tempo feel, and groove.
+
+[How the pipeline works →](music-pipeline.qmd){.pt-more}
+:::
+:::
+
+## Results at a glance
+
+::: {.pt-stats}
+::: {.pt-stat}
+<div class="pt-num">4.60 / 4.81</div>
+<div class="pt-lab">semantic / musical alignment (1 to 5) for our best prompt model, Audible Sensation</div>
+:::
+::: {.pt-stat}
+<div class="pt-num">3.52 / 3.45</div>
+<div class="pt-lab">the same scores for the pretrained Qwen it was fine-tuned from</div>
+:::
+::: {.pt-stat}
+<div class="pt-num">5 of 8</div>
+<div class="pt-lab">style audios where our pipeline was closer than ACE-Step on at least 2 of 3 metrics</div>
+:::
+:::
+
+- **Prompt models.** All three fine-tuned models beat both the pretrained Qwen and ACE-Step's own prompt formatter on semantic and musical alignment, and beat pretrained Qwen on agreement with reference targets. [See the numbers →](results-prompt.qmd)
+- **Style-transfer pipeline.** It tended to do better when the style audio's title named no genre, and ACE-Step tended to do better when it did. The pipeline is held back by its basic instrument sounds. [See the numbers, and judge for yourself →](results-generation.qmd)
+
+::: {.pt-card}
+### Try the listening test
+Hear the same *Happy Birthday* melody restyled by our pipeline and by ACE-Step, and vote on which sounds closer to the target style. Then see how your choices compare with everyone else's.
+
+[Go to the listening test →](results-generation.qmd#listening-test){.pt-more}
+:::
+
+## Explore the site
+
+| Page | What's there |
+|:--|:--|
+| [Prompt algorithm](prompt-algorithm.qmd) | The three interpretation strategies, the synthetic dataset, LoRA fine-tuning, and the evaluation protocol |
+| [Music pipeline](music-pipeline.qmd) | Each step of the style-transfer pipeline, and why we moved away from neural style transfer |
+| [Prompt results](results-prompt.qmd) | Target agreement, semantic and musical alignment, and a small human study |
+| [Generation results](results-generation.qmd) | An interactive listening test, plus the automatic metrics for all eight style audios |
+| [References](references.qmd) | Acknowledgements, AI-use disclosure, audio credits, and all cited sources |
+
+## Code, data and credits
+
+- Code, datasets, evaluation files and audio: [github.com/elywang394/panatone-ai](https://github.com/elywang394/panatone-ai)
+- The *Happy Birthday* content recording is by Alexander Kläser, licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Clips on this site are loudness-matched and compressed for web playback.
+- Style tracks are royalty-free music from [Pixabay](https://pixabay.com/music/), used under the Pixabay Content License.
+- ACE-Step 1.5 provided the baseline audio and prompt formatter.

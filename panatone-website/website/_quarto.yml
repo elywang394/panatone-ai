@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - prompt-algorithm.qmd
+    - music-pipeline.qmd
+    - results-prompt.qmd
+    - results-generation.qmd
+    - references.qmd
+  resources:
+    - audio/**
+    - assets/**
+
+website:
+  title: "PanATone"
+  page-navigation: true
+  navbar:
+    background: primary
+    search: false
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: prompt-algorithm.qmd
+        text: Prompt algorithm
+      - href: music-pipeline.qmd
+        text: Music pipeline
+      - href: results-prompt.qmd
+        text: Prompt results
+      - href: results-generation.qmd
+        text: Generation results
+      - href: references.qmd
+        text: References
+    tools:
+      - icon: github
+        href: https://github.com/elywang394/panatone-ai
+        text: GitHub
+  page-footer:
+    center: "PanATone · Stanford CS230 · Shivani Mruthyunjaya &amp; Erin Wang"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: assets/styles.css
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true

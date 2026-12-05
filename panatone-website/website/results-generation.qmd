@@ -1,0 +1,56 @@
+---
+title: "Generation results"
+subtitle: "Does our pipeline sound closer to the style than ACE-Step?"
+---
+
+We compared our style-transfer pipeline with **ACE-Step 1.5**, a modern music generator. Each was given the same inputs: the same *Happy Birthday* recording as content, and a style audio to imitate. We used **eight style audios** (royalty-free tracks from Pixabay).
+
+Numbers can only say so much about whether something sounds *like* something else, so this page starts with a **listening test**. The automatic metrics come after it, so they don't sway your vote.
+
+## Listening test {#listening-test}
+
+For each style, play the **Style** clip first. Then play **Audio A** and **Audio B**, two restyled versions of *Happy Birthday*, and choose the one that sounds **closer in style** to the Style clip.
+
+- Both play the same tune. Judge the **instruments, feel and rhythm**, not which melody is better or which you like more.
+- One is our pipeline and one is ACE-Step. Their order is random for each set, and we reveal which is which after you vote.
+- After each vote you'll see how everyone else has voted, and what the automatic metrics said. You can do as few or as many sets as you like.
+- Votes are anonymous. We save a random ID made in your browser, which set, your choice and a timestamp, with no names, emails or IP addresses. All clips are loudness-matched so volume doesn't give anything away.
+
+```{=html}
+<script src="assets/settings.js"></script>
+<script src="assets/sets.js"></script>
+<script src="assets/voting.js"></script>
+<div id="panatone-listening-test" class="vote-app"></div>
+<noscript><p>The listening test needs JavaScript.</p></noscript>
+```
+
+## Automatic metrics
+
+For each style audio we scored how close each output is to the style audio on three measures, and we say our pipeline was **closer** when it beat ACE-Step on **at least two of the three**.
+
+| Metric | What it measures | Better is |
+|:--|:--|:--|
+| **CLAP similarity** | Cosine similarity between audio embeddings (CLAP): overall "sound" such as timbre and production, averaged over 10-second windows | higher |
+| **Harmony** | Correlation of pitch-class (chroma) profiles with the style audio, allowing any key shift so transposition doesn't matter | higher |
+| **Minor-ness gap** | Difference in "minor-ness" (best minor key-profile fit minus best major fit) between the output and the style audio | lower |
+
+CLAP alone isn't enough to judge style, so we supplemented it with harmony and minor-ness.
+
+::: {.table-scroll}
+{{< include _generated/generation_table.md >}}
+:::
+
+<p class="pt-note">Bold marks the closer system for each metric. "Genre in title" records whether the style track's title names a genre, our grouping for the genre comparison below.</p>
+
+{{< include _generated/generation_summary.md >}}
+
+### What this suggests
+
+When the style audio's title named a genre, ACE-Step usually did better. When it didn't, our pipeline usually did. Our interpretation, which we haven't tested directly, is that ACE-Step leans on genre-level patterns learned from a large music collection. Without a genre label it tends to produce something that sounds like the *general* genre, rather than like that specific recording. Our pipeline only has the one style audio to work with, so it picks up that recording's particular harmony, mode and groove, but it can't reproduce rich, genre-defining timbres such as rock guitars or a disco rhythm section with its basic instruments.
+
+### Read this with some caution
+
+- **Eight style audios and one content song** is a small sample. "Closer on a majority of audios" is the supported claim, not that the pipeline is generally better. The genre pattern rests on very few audios per group.
+- **These metrics are proxies.** The listening test above is the more direct comparison, and the metrics can disagree with what you hear.
+- **A control** (the first half of each style audio compared with its second half) gives a rough ceiling for CLAP and harmony scores. Both systems sit well below it. Scores are in the [repository](https://github.com/elywang394/panatone-ai/tree/main/Music%20Generation/Music%20Generation%20Audios/Evaluations).
+- Early on we also computed a bootstrap over the CLAP window scores. It describes how stable the CLAP result is within one recording, not a separate metric, so it isn't used to decide wins.

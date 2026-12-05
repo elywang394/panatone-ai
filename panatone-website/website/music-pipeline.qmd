@@ -1,0 +1,65 @@
+---
+title: "Music pipeline"
+subtitle: "Restyling a song from a single style audio, with no training"
+---
+
+## The task
+
+The pipeline takes two audio files:
+
+- a **content audio**, a song whose **melody** we want to keep, and
+- a **style audio**, a reference whose **sound and feel** we want to borrow.
+
+It returns a new recording in which the content melody is still recognizable, but the **instrumentation, harmony voicings and groove** come from the style audio. In our experiments, the content is always the same recording of *Happy Birthday*, so you can hear how different styles transform one familiar tune.
+
+## How it works
+
+```{mermaid}
+flowchart TD
+  S["Style audio"] --> SF["Step 1: Measure style features<br/>tempo · spectral contrast · brightness · percussive balance"]
+  C["Content audio"] --> D["Step 2: Split into stems<br/>Demucs: vocals, bass, drums, ..."]
+  D --> BP["Step 3: Find note candidates<br/>Basic Pitch: pitch, start, end, strength"]
+  C --> BP
+  BP --> MD["Step 4: Decode the melody<br/>local pulse + pitch range,<br/>fix octave jumps"]
+  C --> BT["Step 5: Build the beat and bar grid<br/>Beat This: tempo, bars, key"]
+  SF --> IN["Step 6: Choose instruments<br/>and playing patterns"]
+  MD --> R["Step 7: Render the melody<br/>sounds sampled from the style audio<br/>(minor if the style is minor)"]
+  IN --> R
+  BT --> B["Step 8: Generate the backing<br/>content beats + stylized chords<br/>style pulse and groove"]
+  SF --> B
+  IN --> B
+  R --> X["Step 9: Mix"]
+  B --> X
+  X --> O["Stylized output"]
+```
+
+### Step by step
+
+1. **Measure the style audio.** We take measurements such as tempo, spectral contrast, brightness and percussive balance (with `librosa`). They later decide which instruments and playing patterns to use.
+2. **Split the content song into stems.** `Demucs` separates it into parts such as vocals, bass and drums.
+3. **Find note candidates.** The stems and the full mix go into `Basic Pitch`, which proposes notes with a pitch, start time, end time and strength.
+4. **Decode the melody.** A decoder chooses which candidates form the melody, using the local pulse and pitch range. It then repairs large **octave jumps** by comparing each note with the previous three and moving it to the closest matching octave. This keeps the melody recognizable as the same tune.
+5. **Build the beat and bar grid.** `Beat This` extracts the content's tempo, bar grid and key. We refine its first beat predictions using downbeat estimates and pattern matching with the surrounding measures.
+6. **Choose instruments and patterns.** The style features (for example brightness and percussive balance) decide what instruments and playing patterns to use.
+7. **Render the melody.** The melody is played with **sounds sampled from the style audio**. If the style audio is in a minor key, the melody is converted to minor.
+8. **Generate the backing.** The accompaniment combines the content song's beats and **stylized chords** (*what* to play and *when*) with the style audio's **pulse and groove** (*how* the accompaniment sounds and moves).
+9. **Mix** the backing with the stylized melody to produce the final audio.
+
+### Libraries
+
+[`librosa`](https://librosa.org/) · [`pretty_midi`](https://github.com/craffel/pretty-midi) · [`Demucs`](https://github.com/facebookresearch/demucs) · [`Basic Pitch`](https://github.com/spotify/basic-pitch) · [`Beat This`](https://github.com/CPJKU/beat_this)
+
+## How we got here
+
+Our first plan was **neural style transfer for music mixing**: optimizing an output toward the content of one song and the style of another. It did not produce audibly accurate or aesthetically pleasing results. A hybrid, which paired music generation with a neural-style-transfer loss to steer the output, gave similar results.
+
+So we changed approach and built an **algorithm from scratch** around existing musical feature-extraction tools. Instead of asking a network to blend two songs, the pipeline explicitly extracts what we care about (the melody, the beat grid, the key, the style's sound and groove) and recombines it. The goal was audio with a reasonable level of fidelity and realism.
+
+## What it can't do
+
+- **It only has basic instruments.** Sounds come from the style audio itself and from basic Python instrument libraries. Styles that hinge on a distinctive timbre, or on a genre-specific sound such as rock, disco or lo-fi, aren't captured as well, and the output doesn't reach the realism of a purpose-built music generator.
+- **Style is approximated.** It captures a handful of measurable properties (tempo, brightness, percussive balance, key and mode, groove). Much of what makes a song sound like *itself* isn't measured.
+- **It keeps the content's length.** Every output here is the same length as the content recording (about 52 seconds).
+- **Major and minor only.** Mode handling converts the melody between major and minor, nothing finer.
+
+Next: [see how it compared with ACE-Step, and vote →](results-generation.qmd)
