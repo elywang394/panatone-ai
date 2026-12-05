@@ -150,6 +150,7 @@ main mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow
 .vote-result { margin-top: 0.9rem; padding-top: 0.7rem; border-top: 1px solid var(--pt-border); }
 .vote-result p { margin: 0.3rem 0; }
 .vote-total { font-size: 0.85rem; color: var(--pt-muted); }
+.vote-warn { font-size: 0.9rem; border-left: 4px solid #d9a400; padding: 0.3rem 0.7rem; background: var(--pt-card-bg); border-radius: 0 var(--pt-radius) var(--pt-radius) 0; }
 .vote-metrics { font-size: 0.9rem; }
 
 .vbar { margin: 0.35rem 0; }

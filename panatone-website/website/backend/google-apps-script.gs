@@ -37,12 +37,26 @@ function doPost(e) {
   }
 }
 
-/** Return per-set counts: { ok, aggregate: { setId: {pipeline, ace} }, total, updated }. */
+/** Return per-set counts: { ok, aggregate: { setId: {pipeline, ace} }, total, updated }.
+ *  Also: ?action=status (which sheet am I writing to?) and ?session=<id> (that visitor's votes). */
 function doGet(e) {
-  const action = (e && e.parameter && e.parameter.action) || 'aggregate';
-  if (action !== 'aggregate') return json_({ ok: false, error: 'unknown action' });
-  const values = getSheet_().getDataRange().getValues();
-  return json_(Object.assign({ ok: true }, aggregate_(values)));
+  const params = (e && e.parameter) || {};
+  const action = params.action || 'aggregate';
+  const sheet = getSheet_();
+  const values = sheet.getDataRange().getValues();
+  if (action === 'aggregate') {
+    // Optional ?session=<id> also returns that visitor's own votes ("mine"), so the
+    // website can check that a vote it sent was really saved.
+    const out = Object.assign({ ok: true }, aggregate_(values));
+    if (params.session) out.mine = votesFor_(values, String(params.session));
+    return json_(out);
+  }
+  if (action === 'status') {
+    // For troubleshooting: which spreadsheet and tab is this script writing to?
+    return json_({ ok: true, spreadsheet: sheet.getParent().getName(), tab: sheet.getName(),
+                   voteRows: Math.max(0, values.length - 1) });
+  }
+  return json_({ ok: false, error: 'unknown action' });
 }
 
 /* ---------------- helpers (pure where possible, so they are testable) ---------------- */
@@ -98,8 +112,22 @@ function aggregate_(values) {
   return { aggregate: aggregate, total: total, updated: new Date().toISOString() };
 }
 
+function votesFor_(values, sessionId) {
+  const mine = {};
+  for (let i = 1; i < values.length; i++) {
+    if (values[i][1] === sessionId) mine[values[i][2]] = values[i][3];
+  }
+  return mine;
+}
+
+// If this script was NOT created from the sheet's Extensions > Apps Script menu,
+// it isn't attached to a sheet. Paste the sheet's ID here (the long string in its
+// URL between /d/ and /edit) and redeploy.
+const SPREADSHEET_ID = '';
+
 function getSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SPREADSHEET_ID ? SpreadsheetApp.openById(SPREADSHEET_ID)
+                            : SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(SHEET_NAME);
   if (!sh) sh = ss.insertSheet(SHEET_NAME);
   if (sh.getLastRow() === 0) sh.appendRow(HEADERS);
