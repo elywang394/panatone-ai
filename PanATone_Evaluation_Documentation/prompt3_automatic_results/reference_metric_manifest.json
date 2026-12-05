@@ -1,9 +1,0 @@
-{
-  "generation_hash": "62d9b27e7189f705a1405b658e7a63a58107f5dc19550e4ccd757f72fad62247",
-  "bert_model": "microsoft/deberta-large-mnli",
-  "bert_revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
-  "bert_layers": 18,
-  "idf": false,
-  "rescale_with_baseline": false,
-  "rouge_stemmer": true
-}
